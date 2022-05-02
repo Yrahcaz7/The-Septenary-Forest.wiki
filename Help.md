@@ -84,4 +84,4 @@ Relics boost many aspects of the game, and you can improve upon that with an all
 
 > If you get stuck after you get the first Relic activated, then try generating more light.
 
-After you get 19 Sanctums, you will unlock Devotion. These new buyables will give Devotion for each bought, which boosts Sanctum gain, allowing you to buy more relics. After you have gotten 2 Relics, go for the 22 Sanctums milestone. It will unlock a third Devotion buyable, further increasing Sanctum gain. After that, just keep going for more Relic activations and Sanctum milestones.
+After you get 19 Sanctums, you will unlock Devotion. These new buyables will give Devotion for each bought, which boosts Sanctum gain, allowing you to buy more relics. After you have gotten 2 Relics, go for the 22 Sanctums milestone. It will unlock a third Devotion buyable, further increasing Sanctum gain. After that, just keep going for more Relic activations and Sanctum milestones. Take note: if you get stuck after getting the milestone that keeps Sanctums on Atom resets, go get more Atoms to get unstuck.
