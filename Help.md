@@ -84,4 +84,14 @@ Relics boost many aspects of the game, and you can improve upon that with an all
 
 > If you get stuck after you get the first Relic activated, then try generating more light.
 
-After you get 19 Sanctums, you will unlock Devotion. These new buyables will give Devotion for each bought, which boosts Sanctum gain, allowing you to buy more relics. After you have gotten 2 Relics, go for the 22 Sanctums milestone. It will unlock a third Devotion buyable, further increasing Sanctum gain. After that, just keep going for more Relic activations and Sanctum milestones. Take note: if you get stuck after getting the milestone that keeps Sanctums on Atom resets, go get more Atoms to get unstuck.
+After you get 19 Sanctums, you will unlock Devotion. These new buyables will give Devotion for each bought, which boosts Sanctum gain, allowing you to buy more relics. After you have gotten 2 Relics, go for the 22 Sanctums milestone. It will unlock a third Devotion buyable, further increasing Sanctum gain. After that, just keep going for more Relic activations and Sanctum milestones. Take note: if you get stuck after getting the milestone that keeps Sanctums on Atom resets, go get more Atoms to get unstuck. When you activate your 10th Relic, you will unlock Molecules. 
+
+***
+
+### MOLECULES
+
+Molecules is fairly simple compared to the chaos of previous layers. Just build up your atoms, and reset for Molecules when the gain starts slowing down. Aim for more Molecule milestones, as they unlock more automation and let you keep more things on Molecule resets. As for Molecule upgrades (they can be found under Constructor), they are always worth it because all Molecule things are based off of best or total Molecules.
+
+> When you get the first upgrade that costs atoms, your atom gain will rise dramatically, and you will be able to get a lot more Molecules on each Molecule reset.
+
+As you progress, your total Unique Molecules (the number of Molecule upgrades you have) will start boosting things, and some upgrades will give you extra Unique Molecules. Don't forget to check Relics once in a while to see if you can get or activate another Relic. If you think it's getting a bit slow, go for the challenge achievements (the right-most column). You can get some more now that you have unlocked a row 5 layer.
