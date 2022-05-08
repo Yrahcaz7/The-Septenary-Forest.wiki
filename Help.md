@@ -1,5 +1,3 @@
-Welcome to **The Primordial Tree** wiki!
-
 Below are some tips for progressing in the game. (WARNING: there may be spoilers.)
 
 ***
