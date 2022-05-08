@@ -1,1 +1,3 @@
-Welcome to the The-Primordial-Tree wiki!
+Welcome to **The Primordial Tree** wiki!
+
+Choose a page on the sidebar to the right to get started!
