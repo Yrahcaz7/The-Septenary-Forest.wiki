@@ -2,7 +2,7 @@
 
 note: all functions are written in code as Decimal.function(parameters)
 
-## Format conversions:
+## Format Conversions
 
 fromComponents(sign, layer, mag), fromMantissaExponent(mantissa, exponent)
 > Converts various components to decimals. Can add **_noNormalize** to the end of the function name not normalize the output.
@@ -13,7 +13,7 @@ fromNumber(value), fromString(value)
 fromValue(value)
 > Detects if it's a number or a string, then converts it to a decimal.
 
-## Basic math:
+## Basic Math
 
 abs(value)
 > Absolute value for decimals.
@@ -42,7 +42,7 @@ div(value), divide(value), times(value)
 recip(value), reciprocal(value), reciprocate(value)
 > Find the reciprocal of a decimal.
 
-## Comparators:
+## Comparators
 
 cmp(value), compare(value)
 > Compares two values, and returns -1 for less than, 0 for equals, and 1 for greater than.
@@ -86,7 +86,7 @@ lt_tolerance(value, tolerance), gt_tolerance(value, tolerance)
 lte_tolerance(value, tolerance), gte_tolerance(value, tolerance)
 > Returns true if the value is less than or equal to, or greater than or equal to, respectively (with a relative tolerance).
 
-## Advanced math:
+## Advanced Math
 
 log(value), logarithm(value)
 > Takes the logarithm (with a base of your choosing) of a decimal.
@@ -150,7 +150,7 @@ lambertw(value)
 pentate(value, height = 2, payload = 1)
 > The result of tetrating 'height' times in a row.
 
-## Trig functions:
+## Trig Functions
 
 sin(), asin()
 > Sine and inverse sine function for decimals.
