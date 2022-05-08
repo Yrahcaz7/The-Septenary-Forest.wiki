@@ -1,8 +1,14 @@
 # Custom TMT features
 
-The `color:` property on achievements and milestones overrides the default color.
+These are here in case you want to fork this repository to make your own TPT mod.
 
-The default color is the color of the layer that it is in.
+In that case, these extra features not available in normal TMT will be available for use.
+
+### the `color:` property 
+
+* Location: achievements and milestones.
+
+* Effect: overrides the default color of that achievement or milestone.
 
 # Break Eternity Functions
 
@@ -140,7 +146,10 @@ Equivalent to tetrating to a negative height.
 
 `slog(base = 10)`
 > Returns what height you'd have to get the decimal from tetrate (base).<br>
-Note: cannot be higher than 1.8e308.
+Note: base cannot be higher than 1.8e308.
+
+`ssqrt()`
+> The same as **slog()** but always has a base of 2.
 
 `layeradd(diff, base)`
 > Adds layers to a Decimal, even fractional layers (can also subtract if you enter a negative number),<br>
@@ -197,3 +206,5 @@ the initial price is (priceStart) and it adds (priceAdd) each to the cost purcha
 `efficiencyOfPurchase(cost, currentRpS, deltaRpS)`
 > When comparing two purchases that cost (resource) and increase your resource/sec by (deltaRpS),<br>
 the lowest efficiency score is the better one to purchase.
+
+If anything on this page is inaccurate, please report an issue.
