@@ -1,4 +1,4 @@
-# Break Eternity Function Documentation
+# Break Eternity Functions
 
 note: all functions are written in code as Decimal.function(parameters)
 
