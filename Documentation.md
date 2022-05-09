@@ -4,6 +4,8 @@ These are here in case you want to fork this repository to make your own TPT mod
 
 In that case, these extra features not available in normal TMT will be available for use.
 
+Take note that for challenges will have to add `onEnter() {doReset(this.layer)},` unless you don't want a reset of that layer to happen when you enter the challenge.
+
 ### the `color:` property 
 
 * Location: achievements and milestones.
