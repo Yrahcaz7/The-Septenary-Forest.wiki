@@ -22,7 +22,7 @@ It is best to build up to gaining 5 Quarks before doing your first Quark reset, 
 
 ### SUBATOMIC PARTICLES
 
-Buy one of the buyable Neutrons, first. Next, push your way back up, and then buy either a Proton, Electron or another Neutron. After that, keep buying more Neutrons, and when you can't, buy some Protons and Electrons instead. When you get 3 Subatomic Particles, make sure to buy the new quark upgrades when you can. If you get all of the buyables up to when they cost 6, then you can either buy them again, or try to unlock Hexes. Either option might need a bit of grinding or pushing to get.
+First, buy one of the buyables, preferably Neutrons. Next, push your way back up, and then buy either a Proton, Electron or another Neutron. After that, keep buying more Neutrons, and when you can't, buy some Protons and Electrons instead. When you get 3 Subatomic Particles, make sure to buy the new quark upgrades when you can. If you get all of the buyables up to when they cost 6, then you can either buy them again, or try to unlock Hexes. Either option might need a bit of grinding or pushing to get.
 
 ***
 
@@ -92,4 +92,14 @@ Molecules is fairly simple compared to the chaos of previous layers. Just build 
 
 > When you get the first upgrade that costs atoms, your atom gain will rise dramatically, and you will be able to get a lot more Molecules on each Molecule reset.
 
-As you progress, your total Unique Molecules (the number of Molecule upgrades you have) will start boosting things, and some upgrades will give you extra Unique Molecules. Don't forget to check Relics once in a while to see if you can get or activate another Relic. If you think it's getting a bit slow, go for the challenge achievements (the right-most column). You can get some more now that you have unlocked a row 5 layer.
+As you progress, your total Unique Molecules (the number of Molecule upgrades you have) will start boosting things, and some upgrades will give you extra Unique Molecules. Don't forget to check Relics once in a while to see if you can get or activate another Relic. If you think it's getting a bit slow, go for the challenge achievements (the right-most column). You can get some more now that you have unlocked a row 5 layer. Then, once you get your 15th relic, you will unlock Good Influence.
+
+***
+
+### GOOD INFLUENCE
+
+Good Influence is also simpler than a lot of other layers, but now you have to mange your Relics, Light, Molecules and Good Influence. The complexity is starting to ramp up again. In this layer, you have to do more resets, and accumulate lots of Devotion to gain more Relics and Good Influence. Always buy the Good Influence buyables when you can afford one, because it not only does the Good Influence not go down, it allows you to increase it further because Good Influence is a static resource. 
+
+> Don't forget to go back and get some more Molecules every once in a while. Additionally, at 21 Good Influence you unlock 3 new Molecule upgrades.
+
+There will be a bit more content in the Good Influence layer after, but it's not created yet.
