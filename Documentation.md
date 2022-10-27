@@ -12,6 +12,16 @@ Take note that for challenges will have to add `onEnter() {doReset(this.layer)},
 
 * Effect: overrides the default color of that achievement or milestone.
 
+* Syntax: a string with a css color.
+
+### the `buttonText:` property 
+
+* Location: challenges.
+
+* Effect: overrides the default button text on that challenge. 
+
+* Syntax: an array - [`replace "Finish"`, `replace "Exit Early"`, `replace "Completed"`, `replace "Start"`]. [Falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy) values will be taken as you  want the default for that value.
+
 # Break Eternity Functions
 
 note: all functions are written in code as Decimal.function(parameters)
