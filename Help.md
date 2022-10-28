@@ -102,4 +102,4 @@ Good Influence is also simpler than a lot of other layers, but now you have to m
 
 > Don't forget to go back and get some more Molecules every once in a while. Additionally, at 21 Good Influence you unlock 3 new Molecule upgrades.
 
-There will be a bit more content in the Good Influence layer after, but it's not created yet.
+Make sure to get the first Molecule milestone which gives passive Molecule gain. Don't worry about the second one yet. Now that Molecules are automated, jest keep getting more Good Influence milestones and relics, letting you get more Good Influence and faster. Once the Good Influence effect reaches 1e2500, it will softcap dramatically, and eventually you won't be able to get any more Good Influence buyables. That's the end for now, but a new layer is coming soon!
