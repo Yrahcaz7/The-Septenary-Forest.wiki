@@ -29,7 +29,7 @@ note: all functions are written in code as Decimal.function(parameters)
 ## Format Conversions
 
 `fromComponents(sign, layer, mag)`, `fromMantissaExponent(mantissa, exponent)`
-> Converts various components to decimals. Can add **_noNormalize** to the end of the function name not normalize the output.
+> Converts various components to decimals. Can add **_noNormalize** to the end of the function name to not normalize the output.
 
 `fromNumber(value)`, `fromString(value)`
 > Converts numbers and strings to decimals, respectively.
@@ -52,16 +52,16 @@ note: all functions are written in code as Decimal.function(parameters)
 > Normal rounding, rounding down, rounding up, and truncation, respectively.
 
 `add(value)`, `plus(value)`
-> Adding for decimals.
+> Addition for decimals.
 
 `sub(value)`, `subtract(value)`, `minus(value)`
-> Subtracting for decimals.
+> Subtraction for decimals.
 
 `mul(value)`, `multiply(value)`, `times(value)`
-> Multiplying for decimals.
+> Multiplication for decimals.
 
 `div(value)`, `divide(value)`, `times(value)`
-> Dividing for decimals.
+> Division for decimals.
 
 `recip(value)`, `reciprocal(value)`, `reciprocate(value)`
 > Find the reciprocal of a decimal.
@@ -96,7 +96,7 @@ note: all functions are written in code as Decimal.function(parameters)
 > Returns the value if it is between the minimum and maximum.
 
 `clampMin(min)`, `clampMax(max)`
-> The same as **clamp()** but only applies min and max, respectively.
+> The same as **clamp()** but only applies min or max, respectively.
 
 `cmp_tolerance(value, tolerance)`, `compare_tolerance(value, tolerance)`, `eq_tolerance(value, tolerance)`, `equals_tolerance(value, tolerance)`
 > Returns true if the values are equal, with a relative tolerance.
@@ -149,24 +149,29 @@ note: all functions are written in code as Decimal.function(parameters)
 > Is literally just **gamma()** taken to the natural logarithm.
 
 `tetrate(height = 2, payload = 1)`, `iteratedexp(height = 2, payload = 1)`
-> Raises a decimal to the power of itself (height) times in a row.<br>
-If the payload is not 1, then it is 'iterated exponentiation', the result of exping (payload) to base (decimal) (height) times.
+> Raises a decimal to the power of itself (height) times in a row.
+>
+> If the payload is not 1, then it is 'iterated exponentiation', the result of exping (payload) to base (decimal) (height) times.
 
 `iteratedlog(base = 10, times = 1)`
-> The result of applying log (base) 'times' times in a row.<br>
-Equivalent to tetrating to a negative height.
+> The result of applying log (base) 'times' times in a row.
+>
+> Equivalent to tetrating to a negative height.
 
 `slog(base = 10)`
-> Returns what height you'd have to get the decimal from tetrate (base).<br>
-Note: base cannot be higher than 1.8e308.
+> Returns what height you'd have to get the decimal from tetrate (base).
+>
+> Note: base cannot be higher than 1.79e308.
 
 `ssqrt()`
 > The same as **slog()** but always has a base of 2.
 
 `layeradd(diff, base)`
-> Adds layers to a Decimal, even fractional layers (can also subtract if you enter a negative number),<br>
-like adding 'diff' to the number's slog (base) representation.<br>
-Similar to tetrate base (base) and iterated log base (base).
+> Adds layers to a Decimal, even fractional layers (can also subtract if you enter a negative number),
+>
+> like adding 'diff' to the number's slog (base) representation.
+>
+> Similar to tetrate base (base) and iterated log base (base).
 
 `layeradd10(diff)`
 > The same as **Layeradd()** but always has a base of 10.
@@ -200,23 +205,28 @@ Similar to tetrate base (base) and iterated log base (base).
 ## Special formulas:
 
 `affordGeometricSeries(resourcesAvailable, priceStart, priceRatio, currentOwned)`
-> If you're willing to spend (resourcesAvailable), and you want to buy something with multiplicatively increasing cost each purchase, how much of it can you buy?<br>
-Other parameters: priceStart = starting price, priceRatio = multiplying cost, currentOwned = amount already owned.
+> If you're willing to spend (resourcesAvailable), and you want to buy something with multiplicatively increasing cost each purchase, how much of it can you buy?
+>
+> Other parameters: priceStart = starting price, priceRatio = multiplying cost, currentOwned = amount already owned.
 
 `sumGeometricSeries(numItems, priceStart, priceRatio, currentOwned)`
-> How much resource would it cost to buy (numItems) items if you already have (currentOwned),<br>
-the initial price is (priceStart), and it multiplies the cost by (priceRatio) each purchase?
+> How much resource would it cost to buy (numItems) items if you already have (currentOwned),
+>
+> the initial price is (priceStart), and it multiplies the cost by (priceRatio) each purchase?
 
 `affordArithmeticSeries(resourcesAvailable, priceStart, priceAdd, currentOwned)`
-> If you're willing to spend (resourcesAvailable), and you want to buy something with additively increasing cost each purchase, how much of it can you buy?<br>
-Other parameters: priceStart = starting price, priceRatio = multiplying cost, currentOwned = amount already owned.
+> If you're willing to spend (resourcesAvailable), and you want to buy something with additively increasing cost each purchase, how much of it can you buy?
+>
+> Other parameters: priceStart = starting price, priceRatio = multiplying cost, currentOwned = amount already owned.
 
 `sumArithmeticSeries(numItems, priceStart, priceAdd, currentOwned)`
-> How much resource would it cost to buy (numItems) items if you already have (currentOwned),<br>
-the initial price is (priceStart) and it adds (priceAdd) each to the cost purchase?
+> How much resource would it cost to buy (numItems) items if you already have (currentOwned),
+>
+> the initial price is (priceStart) and it adds (priceAdd) each to the cost purchase?
 
 `efficiencyOfPurchase(cost, currentRpS, deltaRpS)`
-> When comparing two purchases that cost (resource) and increase your resource/sec by (deltaRpS),<br>
-the lowest efficiency score is the better one to purchase.
+> When comparing two purchases that cost (resource) and increase your resource/sec by (deltaRpS),
+>
+> the lowest efficiency score is the better one to purchase.
 
 If anything on this page is inaccurate, please report an issue.
