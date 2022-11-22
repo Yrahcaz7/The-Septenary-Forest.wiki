@@ -58,17 +58,17 @@ Keep going until you get the 45 total Atoms milestone, and the you will unlock a
 
 ### PRAYERS
 
-On this layer, you just need to build up resources and get more prayers and prayer upgrades. Keep in mind that resetting a layer higher than it resets all prayer upgrades. (However, Hex and Subatomic Particle resets do not reset any prayer things besides prayer upgrades). Keep in mind that prayer resets also reset divinity. Once you unlock holiness, make sure to build it up (it resets if the resetting layer is higher than prayers) so you can buy Holy Channeling and Church Relics.
+On this layer, you just need to build up resources and get more prayers and prayer upgrades. Keep in mind that resetting a layer higher than it resets all prayer upgrades. (However, Hex and Subatomic Particle resets do not reset any prayer things besides prayer upgrades). Keep in mind that prayer resets also reset Divinity. Once you unlock Holiness, make sure to build it up (it resets if the resetting layer is higher than prayers) so you can buy Holy Channeling and Church Relics.
 
-> After that, your prayer gain will be greatly boosted, so you can build up some more resources. Just keep buying more upgrades, occasionally grinding some Atoms and Demon Souls when you get stuck.
+> After that, your Prayer gain will be greatly boosted, so you can build up some more resources. Just keep buying more upgrades, occasionally grinding some Atoms and Demon Souls when you get stuck.
 
-When you unlock Hymns, it will be a bit confusing at first. Like Holiness, you get more by doing a prayer reset. However, the amount of Hymns get is based on your Holiness. You need 250 Holiness for your first Hymn, 500 for your second, 750 for your third, etc. Once you buy all the prayer upgrades, then keep building up more Prayers until you can unlock Sanctums.
+When you unlock Hymns, it will be a bit confusing at first. Like Holiness, you get more by doing a prayer reset. However, the amount of Hymns you get is based on your Holiness. You need 250 Holiness for your first Hymn, 500 for your second, 750 for your third, etc. Once you buy all the prayer upgrades, keep building up more Prayers until you can unlock Sanctums.
 
 ***
 
 ### SANCTUMS
 
-This layer doesn't have much in itself. The screen is empty besides milestones. However, the first milestone unlocks a new mechanic for prayers: Research. The research will appear as a new column of upgrades to the right of the others. Read the requirements for unlocking them, and once you achieve them, it will unlock a new upgrade. These new upgrades are very useful, and will allow you to get many more Sanctums, especially the last one, Silver Sanctums. 
+This layer doesn't have much in itself. The screen is empty besides milestones. However, the first milestone unlocks a new mechanic for prayers: Research. The research will appear as a new column of upgrades to the right of the others. Read the requirements for unlocking them, and once you achieve them, it will unlock a new upgrade. These new upgrades are very useful, and will allow you to get many more Sanctums, especially the last one, Silver Sanctums.
 
 > Once you get 4 Sanctums, you unlock four more upgrades. If you can't reach the next one, reset for more Sanctums to unlock more automation milestones. The new last upgrade, Gold Sanctums, expands on Silver Sanctums and allows you to buy even more Sanctums.
 
@@ -98,8 +98,18 @@ As you progress, your total Unique Molecules (the number of Molecule upgrades yo
 
 ### GOOD INFLUENCE
 
-Good Influence is also simpler than a lot of other layers, but now you have to mange your Relics, Light, Molecules and Good Influence. The complexity is starting to ramp up again. In this layer, you have to do more resets, and accumulate lots of Devotion to gain more Relics and Good Influence. Always buy the Good Influence buyables when you can afford one, because it not only does the Good Influence not go down, it allows you to increase it further because Good Influence is a static resource. 
+Good Influence is also simpler than a lot of other layers, but now you have to mange your Relics, Light, Molecules and Good Influence. The complexity is starting to ramp up again. In this layer, you have to do more resets, and accumulate lots of Devotion to gain more Relics and Good Influence. Always buy the Good Influence buyables when you can afford one, because not only does the Good Influence effect not go down, it allows you to increase it further because Good Influence is a static resource.
 
 > Don't forget to go back and get some more Molecules every once in a while. Additionally, at 21 Good Influence you unlock 3 new Molecule upgrades.
 
-Make sure to get the first Molecule milestone which gives passive Molecule gain. Don't worry about the second one yet. Now that Molecules are automated, jest keep getting more Good Influence milestones and relics, letting you get more Good Influence and faster. Once the Good Influence effect reaches 1e2500, it will softcap dramatically, and eventually you won't be able to get any more Good Influence buyables. That's the end for now, but a new layer is coming soon!
+Make sure to get the first Molecule milestone which gives passive Molecule gain. Don't worry about the second one yet. Now that Molecules are automated, jest keep getting more Good Influence milestones and relics, letting you get more Good Influence and faster. Once the Good Influence effect reaches 1e2500, it will softcap dramatically, and eventually you won't be able to get any more Good Influence buyables. Make sure you have gotten the third relic upgrade, then push for more light if you still can. Soon enough, you will have enough demon souls to unlock Evil Influence.
+
+***
+
+### EVIL INFLUENCE
+
+Unlike what you would assume, Evil Influence is not at all like Good Influence. Its mechanics will remind you of hexes and prayers, with how the upgrades and resource generation works. All you need to do is keep buying more upgrades, and getting more Relics and Good Influence when you can. Make sure to enter relic activation after getting more Good Influence, because light gain is now based off of your Good Influence (from the third relic upgrade.) Keep accumulating Evil Power to get the milestones and more Evil Influence.
+
+> If you are stuck, make sure you aren't missing anything (e.g. can get another upgrade or Relic) and if that's not it, just come back a bit later, and your Evil Power will have accumulated offline, and you should be able to get further.
+
+Another feature is planned to be added to this layer. Stay tuned!
