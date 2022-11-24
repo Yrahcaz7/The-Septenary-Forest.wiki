@@ -4,7 +4,7 @@ These are here in case you want to fork this repository to make your own TPT mod
 
 In that case, these extra features not available in normal TMT will be available for use.
 
-Take note that for challenges will have to add `onEnter() {doReset(this.layer)},` unless you don't want a reset of that layer to happen when you enter the challenge.
+Take note that for challenges will have to add `doReset: true,` unless you don't want a reset of that layer to happen when you enter the challenge.
 
 ### the `color:` property 
 
@@ -21,6 +21,14 @@ Take note that for challenges will have to add `onEnter() {doReset(this.layer)},
 * Effect: overrides the default button text on that challenge. 
 
 * Syntax: an array - [`replace "Finish"`, `replace "Exit Early"`, `replace "Completed"`, `replace "Start"`]. [Falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy) values will be taken as you  want the default for that value.
+
+### the `doReset:` property 
+
+* Location: challenges.
+
+* Effect: makes the challenge do a reset of its layer on enter and exit. 
+
+* Syntax: a boolean.
 
 # Break Eternity Functions
 
