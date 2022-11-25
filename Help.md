@@ -4,13 +4,13 @@ Below are some tips for progressing in the game. (WARNING: there may be spoilers
 
 ### ESSENCE
 
-Do resets, buy Essence upgrades & buyables, and let your Points grow. There really isn't much to this phase of the game.
+Do resets, buy Essence upgrades & rebuyables, and let your Points grow. There really isn't much to this phase of the game.
 
 ***
 
 ### CORES
 
-Once you unlock Cores, buy one of each buyable first. Then, keep building up your essence and buying more Core buyables. (The second one has a harsher cost scaling, but its effect is exponential.) Once you unlock Core upgrades, don't buy them right away. Keep building up your Essence and Cores until you have over twice as much the cost. Also, when you get enough Essence to unlock Quarks, don't get it right away. Buy the third core upgrade first, as it increases Quark gain.
+Once you unlock Cores, buy one of each rebuyable first. Then, keep building up your essence and buying more Core rebuyables. (The second one has a harsher cost scaling, but its effect is exponential.) Once you unlock Core upgrades, don't buy them right away. Keep building up your Essence and Cores until you have over twice as much the cost. Also, when you get enough Essence to unlock Quarks, don't get it right away. Buy the third core upgrade first, as it increases Quark gain.
 
 ***
 
@@ -22,7 +22,7 @@ It is best to build up to gaining 5 Quarks before doing your first Quark reset, 
 
 ### SUBATOMIC PARTICLES
 
-First, buy one of the buyables, preferably Neutrons. Next, push your way back up, and then buy either a Proton, Electron or another Neutron. After that, keep buying more Neutrons, and when you can't, buy some Protons and Electrons instead. When you get 3 Subatomic Particles, make sure to buy the new quark upgrades when you can. If you get all of the buyables up to when they cost 6, then you can either buy them again, or try to unlock Hexes. Either option might need a bit of grinding or pushing to get.
+First, buy one of the rebuyables, preferably Neutrons. Next, push your way back up, and then buy either a Proton, Electron or another Neutron. After that, keep buying more Neutrons, and when you can't, buy some Protons and Electrons instead. When you get 3 Subatomic Particles, make sure to buy the new quark upgrades when you can. If you get all of the rebuyables up to when they cost 6, then you can either buy them again, or try to unlock Hexes. Either option might need a bit of grinding or pushing to get.
 
 ***
 
@@ -30,7 +30,7 @@ First, buy one of the buyables, preferably Neutrons. Next, push your way back up
 
 In this part, what you need to do for the most part is just grind and push to unlock milestones and new upgrades. You should get at least 25 Hexes from resetting the first time to unlock the first two milestones. When you unlock the last Hex milestone, be sure to go purchase the new Core upgrades when you can. They shouldn't be that hard to get. After you get the Core Continuation upgrade and all of the new Core upgrades, you won't have to check Cores for a while. Then it's back to grinding.
 
-> Also, once in a while you'll want to go back to Subatomic Particles to check if you can get some more of the buyables. Once you get get the Sub Core Particle Fusion upgrade, you should go and buy all of the new upgrades when you can.
+> Also, once in a while you'll want to go back to Subatomic Particles to check if you can get some more of the rebuyables. Once you get get the Sub Core Particle Fusion upgrade, you should go and buy all of the new upgrades when you can.
 
 When you get 1e60 Hexes, either do a Demon Souls reset, or build up more to get the Hexed Subatomic Particle upgrade. If you pick the latter, be sure to make use of the upgrade and get more Subatomic Particles when you can. Then, you should try to unlock the highest milestone you can from the reset.
 
@@ -82,7 +82,7 @@ Relics boost many aspects of the game, and you can improve upon that with an all
 
 > If you get stuck after you get the first Relic activated, then try generating more light.
 
-After you get 19 Sanctums, you will unlock Devotion. These new buyables will give Devotion for each bought, which boosts Sanctum gain, allowing you to buy more relics. After you have gotten 2 Relics, go for the 22 Sanctums milestone. It will unlock a third Devotion buyable, further increasing Sanctum gain. After that, just keep going for more Relic activations and Sanctum milestones. Take note: if you get stuck after getting the milestone that keeps Sanctums on Atom resets, go get more Atoms to get unstuck. When you activate your 10th Relic, you will unlock Molecules. 
+After you get 19 Sanctums, you will unlock Devotion. These new rebuyables will give Devotion for each bought, which boosts Sanctum gain, allowing you to buy more relics. After you have gotten 2 Relics, go for the 22 Sanctums milestone. It will unlock a third Devotion rebuyable, further increasing Sanctum gain. After that, just keep going for more Relic activations and Sanctum milestones. Take note: if you get stuck after getting the milestone that keeps Sanctums on Atom resets, go get more Atoms to get unstuck. When you activate your 10th Relic, you will unlock Molecules. 
 
 ***
 
@@ -98,11 +98,11 @@ As you progress, your total Unique Molecules (the number of Molecule upgrades yo
 
 ### GOOD INFLUENCE
 
-Good Influence is also simpler than a lot of other layers, but now you have to mange your Relics, Light, Molecules and Good Influence. The complexity is starting to ramp up again. In this layer, you have to do more resets, and accumulate lots of Devotion to gain more Relics and Good Influence. Always buy the Good Influence buyables when you can afford one, because not only does the Good Influence effect not go down, it allows you to increase it further because Good Influence is a static resource.
+Good Influence is also simpler than a lot of other layers, but now you have to mange your Relics, Light, Molecules and Good Influence. The complexity is starting to ramp up again. In this layer, you have to do more resets, and accumulate lots of Devotion to gain more Relics and Good Influence. Always buy the Good Influence rebuyables when you can afford one, because not only does the Good Influence effect not go down, it allows you to increase it further because Good Influence is a static resource.
 
 > Don't forget to go back and get some more Molecules every once in a while. Additionally, at 21 Good Influence you unlock 3 new Molecule upgrades.
 
-Make sure to get the first Molecule milestone which gives passive Molecule gain. Don't worry about the second one yet. Now that Molecules are automated, jest keep getting more Good Influence milestones and relics, letting you get more Good Influence and faster. Once the Good Influence effect reaches 1e2500, it will softcap dramatically, and eventually you won't be able to get any more Good Influence buyables. Make sure you have gotten the third relic upgrade, then push for more light if you still can. Soon enough, you will have enough demon souls to unlock Evil Influence.
+Make sure to get the first Molecule milestone which gives passive Molecule gain. Don't worry about the second one yet. Now that Molecules are automated, jest keep getting more Good Influence milestones and relics, letting you get more Good Influence and faster. Once the Good Influence effect reaches 1e2500, it will softcap dramatically, and eventually you won't be able to get any more Good Influence rebuyables. Make sure you have gotten the third relic upgrade, then push for more light if you still can. Soon enough, you will have enough demon souls to unlock Evil Influence.
 
 ***
 
@@ -133,4 +133,4 @@ When you reset for a second War, you will unlock a new Gate of Evil challenge. T
 > When it seems that you can't get your Evil Power any higher, forgo Evil Power generation and try to maximize your Evil Influence and Relics to push for the rest of the Evil Influence upgrades. Once you get most of them, your Evil Power generation will shoot up again, allowing you to complete the challenge once you get all the upgrades.
 > 
 
-More content for the third War is coming soon!
+In the third War, you will start having to go to the Influences tab in War. This tab has rebuyables which boost your Good Influence and Evil Influence gain. In the fourth and fifth Wars, you will unlock another rebuyable each. If you get stuck, generate some more light, and make sure you didn't miss anything (e.g. never re-got the demon soul challenges.) After the fifth war, there isn't really anything new, just keep getting more War rebuyables, generating more light etc. More content coming soon!
