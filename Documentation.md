@@ -6,6 +6,8 @@ In that case, these extra features not available in normal TMT will be available
 
 Take note that for challenges will have to add `doReset: true,` unless you don't want a reset of that layer to happen when you enter the challenge.
 
+An additional note: The Primordial Tree includes `rebuyables`, but internally these are really just `buyables`, with the text being displayed to the user saying `rebuyables` instead of `buyables`. Just a clarification.
+
 ### the `color:` property
 
 * Location: achievements and milestones.
