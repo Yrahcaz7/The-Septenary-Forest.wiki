@@ -10,13 +10,13 @@ Do resets, buy Essence upgrades & buyables, and let your Points grow. There real
 
 ### CORES
 
-Once you unlock Cores, buy one of each buyable first. Then, keep building up your essence and buying more Core buyables. (the second one has a harsher cost scaling, but it's effect is exponential.) Once you unlock Core upgrades, don't buy them right away. Keep building up your Essence and Cores until you have over twice as much the cost. Also, when you get enough Essence to unlock Quarks, don't get it right away. Buy the third core upgrade first, as it increases Quark gain.
+Once you unlock Cores, buy one of each buyable first. Then, keep building up your essence and buying more Core buyables. (The second one has a harsher cost scaling, but its effect is exponential.) Once you unlock Core upgrades, don't buy them right away. Keep building up your Essence and Cores until you have over twice as much the cost. Also, when you get enough Essence to unlock Quarks, don't get it right away. Buy the third core upgrade first, as it increases Quark gain.
 
 ***
 
 ### QUARKS
 
-It is best to build up to gaining 5 Quarks before doing your first Quark reset, so you unlock the new essence upgrades. This also allows you to buy Quark Power and subsequent upgrades, with 2 quarks remaining. After that, just keep building up Essence and Cores, and unlock new Essence and Quark upgrades. When you get close to getting a milestone, keep pushing a but more to get it, because their effects are extremely useful. As soon as you unlock Subatomic Particles, you should perform a Subatomic Particle reset. Grinding more Quarks is useless until you get the milestone that allows you to buy max Subatomic Particles.
+It is best to build up to gaining 5 Quarks before doing your first Quark reset, so you unlock the new essence upgrades. This also allows you to buy Quark Power and subsequent upgrades, with 2 quarks remaining. After that, just keep building up Essence and Cores, and get more Essence and Quark upgrades. When you get close to getting a milestone, keep pushing a bit more to get it, because their effects are extremely useful. As soon as you unlock Subatomic Particles, you should perform a Subatomic Particle reset. Grinding more Quarks is useless until you get the milestone that allows you to buy max Subatomic Particles.
 
 ***
 
@@ -112,4 +112,25 @@ Unlike what you would assume, Evil Influence is not at all like Good Influence. 
 
 > If you are stuck, make sure you aren't missing anything (e.g. can get another upgrade or Relic) and if that's not it, just come back a bit later, and your Evil Power will have accumulated offline, and you should be able to get further.
 
-Another feature is planned to be added to this layer. Stay tuned!
+When you get the last milestone, you will unlock the Gate of Evil, which provides more challenges to complete. Some of these challenges require some thinking, but they shouldn't be overly hard. Once you complete the third one, you will unlock Wars.
+
+***
+
+### WARS
+
+Wars conjoins the good and evil branches of the tree, requiring both Good Influence and Evil Influence to reset. Once you have enough, immediately reset for a War. There is no point in delaying. Doing a War reset will reset almost everything, but give boosts to every aspect of the game. There are also milestones which automate tons of different things. Once you reach the end of Evil Influence again, push for the Good Influence and Evil Influence required, and you should be able to reset for your second War.
+
+> If you find yourself getting stuck in a part, refer to that respective section on this page. Making sure you enabled any new autobuyers from War milestones also could help. Make sure you didn't miss anything.
+
+When you reset for a second War, you will unlock a new Gate of Evil challenge. This is important, because your Evil Influence gain starts falling behind, and the reward for this new challenge is a multiplier to your Evil Influence gain. One thing to note is that this new challenge is very hard and requires some strategy.
+
+> In the new Gate of Evil challenge, try to maximize your Evil Power in every possible way, including, but not limited to:
+>
+> - not doing any manual resets to keep your currencies
+>
+> - only picking upgrades that boost your Evil Power when possible
+>
+> When it seems that you can't get your Evil Power any higher, forgo Evil Power generation and try to maximize your Evil Influence and Relics to push for the rest of the Evil Influence upgrades. Once you get most of them, your Evil Power generation will shoot up again, allowing you to complete the challenge once you get all the upgrades.
+> 
+
+More content for the third War is coming soon!
