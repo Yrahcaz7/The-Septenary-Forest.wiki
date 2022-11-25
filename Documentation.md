@@ -6,7 +6,7 @@ In that case, these extra features not available in normal TMT will be available
 
 Take note that for challenges will have to add `doReset: true,` unless you don't want a reset of that layer to happen when you enter the challenge.
 
-### the `color:` property 
+### the `color:` property
 
 * Location: achievements and milestones.
 
@@ -14,7 +14,7 @@ Take note that for challenges will have to add `doReset: true,` unless you don't
 
 * Syntax: a string with a css color.
 
-### the `buttonText:` property 
+### the `buttonText:` property
 
 * Location: challenges.
 
@@ -22,11 +22,27 @@ Take note that for challenges will have to add `doReset: true,` unless you don't
 
 * Syntax: an array - [`replace "Finish"`, `replace "Exit Early"`, `replace "Completed"`, `replace "Start"`]. [Falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy) values will be taken as you  want the default for that value.
 
-### the `doReset:` property 
+### the `doReset:` property
 
 * Location: challenges.
 
-* Effect: makes the challenge do a reset of its layer on enter and exit. 
+* Effect: makes the challenge do a reset of its layer on enter and exit.
+
+* Syntax: a boolean.
+
+### the `noAutoExit:` property
+
+* Location: challenges.
+
+* Effect: makes you not exit the challenge on any prestiges (normally, when you do a prestige at or above the row the active challenge is in, it automatically exits it.)
+
+* Syntax: a boolean.
+
+### the `onPrestigeIsAfterGain:` property
+
+* Location: layers.
+
+* Effect: makes the `onPrestige(gain)` function of that layer trigger after prestige resource gain but before resetting anything. A very technical property, only to be used in specific cases.
 
 * Syntax: a boolean.
 
