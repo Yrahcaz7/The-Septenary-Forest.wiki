@@ -133,4 +133,20 @@ When you reset for a second War, you will unlock a new Gate of Evil challenge. T
 > When it seems that you can't get your Evil Power any higher, forgo Evil Power generation and try to maximize your Evil Influence and Relics to push for the rest of the Evil Influence upgrades. Once you get most of them, your Evil Power generation will shoot up again, allowing you to complete the challenge once you get all the upgrades.
 > 
 
-In the third War, you will start having to go to the Influences tab in War. This tab has rebuyables which boost your Good Influence and Evil Influence gain. In the fourth and fifth Wars, you will unlock another rebuyable each. If you get stuck, generate some more light, and make sure you didn't miss anything (e.g. never re-got the demon soul challenges.) After the fifth war, there isn't really anything new, just keep getting more War rebuyables, generating more light etc. More content coming soon!
+In the third War, you will start having to go to the Influences tab in War. This tab has rebuyables which boost your Good Influence and Evil Influence gain. In the fourth and fifth Wars, you will unlock another rebuyable each. If you get stuck, generate some more light, and make sure you didn't miss anything (e.g. never re-got the demon soul challenges.) After the fifth War, until the ninth War, there isn't really anything new, just keep getting more War rebuyables, generating more light etc.
+
+> When you get your ninth War, you will unlock another rebuyable, which boosts molecule gain. This won't seem very important yet, but it will soon.
+
+At your tenth war, you will unlock Cellular Life, which needs 1e25 molecules to unlock. Just keep going until you have enough. You won't be able to get your eleventh War yet, so focus on unlocking Cellular Life.
+
+***
+
+### CELLULAR LIFE
+
+Cellular Life consists of milestones, and rebuyables called Tissues. The later Tissues are always better than the previous ones, so make sure to buy them in that order. As you get more milestones, you will keep more things on reset, and unlock more Tissues. Once you unlock the last Tissue - Connective Tissue - and buy one, you should be able to get your eleventh War. Keep building up more Molecules, getting more Cellular Life and Connective Tissues, and get more Wars.
+
+> Make sure to check Wars once in a while even if you can't get another to get more Influences, because these are vital.
+
+The milestone for the eleventh War decreases the scaling of Relic Hoarding, which allows you to get more of them, and get closer to your twelfth War. Once you get your twelfth War, the cap on Power of Good will increase, so make sure to buy that again.
+
+This is the end for now, but more content is coming soon!
