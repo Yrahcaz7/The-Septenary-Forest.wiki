@@ -2,6 +2,8 @@ Welcome to **The Primordial Tree** wiki!
 
 Choose a page on the sidebar to the right to get started!
 
+> Note: if you are on a small device, the bar might be at the bottom instead.
+
 `Documentation` is for if you want to fork this and make your own game; things not mentioned there are already in `Acamaeda/The-Modding-Tree`'s docs.
 
 `Help` is for if you get stuck in the game and need help, but beware of spoilers! If you don't want spoilers, don't scroll down past the last layer you have unlocked!
