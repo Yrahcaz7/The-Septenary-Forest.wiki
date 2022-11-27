@@ -147,6 +147,6 @@ Cellular Life consists of milestones, and rebuyables called Tissues. The later T
 
 > Make sure to check Wars once in a while even if you can't get another to get more Influences, because these are vital.
 
-The milestone for the eleventh War decreases the scaling of Relic Hoarding, which allows you to get more of them, and get closer to your twelfth War. Once you get your twelfth War, the cap on Power of Good will increase, so make sure to buy that again.
+The milestone for the eleventh War decreases the scaling of Relic Hoarding, which allows you to get more of them, and get closer to your twelfth War. The War milestones after that increase the cap on Power of Good, so make sure to buy that up to max again. At this point you should have the last Cellular Life milestone. If you don't, go get it right away. It automates Cellular Life gain, which is vital for what lies ahead. Once you get that milestone, spam Tissues and get more Wars. Once you get your eighteenth War, you can automate your Tissues, so you can finally relax.
 
-This is the end for now, but more content is coming soon!
+> Keep pushing until you get twenty-two Wars, because that milestone increases the max Power of Good by a lot. Once you achieve max of Power of Good again, you will get stuck. But that's fine, as more content is coming soon!
