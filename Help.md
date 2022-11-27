@@ -149,4 +149,10 @@ Cellular Life consists of milestones, and rebuyables called Tissues. The later T
 
 The milestone for the eleventh War decreases the scaling of Relic Hoarding, which allows you to get more of them, and get closer to your twelfth War. The War milestones after that increase the cap on Power of Good, so make sure to buy that up to max again. At this point you should have the last Cellular Life milestone. If you don't, go get it right away. It automates Cellular Life gain, which is vital for what lies ahead. Once you get that milestone, spam Tissues and get more Wars. Once you get your eighteenth War, you can automate your Tissues, so you can finally relax.
 
-> Keep pushing until you get twenty-two Wars, because that milestone increases the max Power of Good by a lot. Once you achieve max of Power of Good again, you will get stuck. But that's fine, as more content is coming soon!
+> Keep pushing until you get twenty-two Wars, because that milestone increases the max Power of Good by a lot. Once you achieve max of Power of Good again - if you get stuck - grind some more light.
+
+Once you get your twenty-fourth War, you will unlock Protein, which is a new tab in Cellular Life. Protein is basically a mini-reset which converts your Cellular Life to Protein, which you can spend on some rebuyables. Keep getting more Protein, and make sure to check back at Wars once in a while. If you are unsure what rebuyables to buy, you can always use nerd mode to see the formulas. Eventually, you will reach thirty-six wars, and you will auto get Wars from then on from the milestone.
+
+> Your Protein scaling will start to get slower when you near sixty Wars, but when you reach it, you will unlock three more Protein rebuyables and unlock an autobuyer for Influences. At this point, you can focus solely on Protein (with occasionally grinding some more light.)
+
+As you buy enough of the buyable "Passive Discovery" you will notice that it is less efficient to use the Protein mini-reset button than to just wait. From there on, the game becomes less active again, and you can relax until... ***no spoilers here! wait until I release it!***
