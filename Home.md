@@ -8,6 +8,6 @@ Choose a page on the sidebar to the right to get started!
 
 `Help` is for if you get stuck in the game and need help, but beware of spoilers! If you don't want spoilers, don't scroll down past the last layer you have unlocked!
 
-If you feel something is missing from either, just open an [Issue](https://github.com/Yrahcaz7/The-Primordial-Tree/issues), and I will try to get to it when I have the time.
+If you feel something is missing from either, just open an [Issue](https://github.com/Yrahcaz7/The-Primordial-Tree/issues/new/choose), and I will try to get to it when I have the time.
 
 If you are not sure how to open an issue, check the [Github guide here](https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-an-issue).
