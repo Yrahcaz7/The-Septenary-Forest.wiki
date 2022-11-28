@@ -2,7 +2,7 @@ Below are some tips for progressing in the game. (WARNING: there may be spoilers
 
 > Note: there may be slight inaccuracies due to the major rebalancing, but it will still be generally correct.
 >
-> If there is something majorly off, please open an [Issue](https://github.com/Yrahcaz7/The-Primordial-Tree/issues). If you are not sure how to, check [Here](https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-an-issue).
+> If there is something majorly off, please open an [Issue](https://github.com/Yrahcaz7/The-Primordial-Tree/issues/new/choose). If you are not sure how to, check [Here](https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-an-issue).
 
 ***
 
