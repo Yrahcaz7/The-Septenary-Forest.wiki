@@ -1,5 +1,9 @@
 Below are some tips for progressing in the game. (WARNING: there may be spoilers.)
 
+> Note: there may be slight inaccuracies due to the major rebalancing, but it will still be generally correct.
+>
+> If there is something majorly off, please open an [Issue](https://github.com/Yrahcaz7/The-Primordial-Tree/issues). If you are not sure how to, check [Here](https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-an-issue).
+
 ***
 
 ### ESSENCE
@@ -80,7 +84,7 @@ Eventually, as more and more things are automated, you will reach 10 Sanctums, a
 
 Relics boost many aspects of the game, and you can improve upon that with an all-new feature: Activation. You will see a big box on your screen that says "Activate Relics", with a long description. What it does is activates one of your Relics to gain more buffs. However, to accomplish this, you need Light. Light is generated instead of points when you enter "Activate Relics". As you get closer to the goal of Light, "Activate Relics" will get brighter.
 
-> If you get stuck after you get the first Relic activated, then try generating more light.
+> If you get stuck after you get the first Relic activated, then try generating more Light.
 
 After you get 19 Sanctums, you will unlock Devotion. These new rebuyables will give Devotion for each bought, which boosts Sanctum gain, allowing you to buy more relics. After you have gotten 2 Relics, go for the 22 Sanctums milestone. It will unlock a third Devotion rebuyable, further increasing Sanctum gain. After that, just keep going for more Relic activations and Sanctum milestones. Take note: if you get stuck after getting the milestone that keeps Sanctums on Atom resets, go get more Atoms to get unstuck. When you activate your 10th Relic, you will unlock Molecules. 
 
@@ -102,13 +106,13 @@ Good Influence is also simpler than a lot of other layers, but now you have to m
 
 > Don't forget to go back and get some more Molecules every once in a while. Additionally, at 21 Good Influence you unlock 3 new Molecule upgrades.
 
-Make sure to get the first Molecule milestone which gives passive Molecule gain. Don't worry about the second one yet. Now that Molecules are automated, jest keep getting more Good Influence milestones and relics, letting you get more Good Influence and faster. Once the Good Influence effect reaches 1e2500, it will softcap dramatically, and eventually you won't be able to get any more Good Influence rebuyables. Make sure you have gotten the third relic upgrade, then push for more light if you still can. Soon enough, you will have enough demon souls to unlock Evil Influence.
+Make sure to get the first Molecule milestone which gives passive Molecule gain. Don't worry about the second one yet. Now that Molecules are automated, jest keep getting more Good Influence milestones and relics, letting you get more Good Influence and faster. Once the Good Influence effect reaches 1e2500, it will softcap dramatically, and eventually you won't be able to get any more Good Influence rebuyables. Make sure you have gotten the third relic upgrade, then push for more Light if you still can. Soon enough, you will have enough demon souls to unlock Evil Influence.
 
 ***
 
 ### EVIL INFLUENCE
 
-Unlike what you would assume, Evil Influence is not at all like Good Influence. Its mechanics will remind you of hexes and prayers, with how the upgrades and resource generation works. All you need to do is keep buying more upgrades, and getting more Relics and Good Influence when you can. Make sure to enter relic activation after getting more Good Influence, because light gain is now based off of your Good Influence (from the third relic upgrade.) Keep accumulating Evil Power to get the milestones and more Evil Influence.
+Unlike what you would assume, Evil Influence is not at all like Good Influence. Its mechanics will remind you of hexes and prayers, with how the upgrades and resource generation works. All you need to do is keep buying more upgrades, and getting more Relics and Good Influence when you can. Make sure to enter relic activation after getting more Good Influence, because Light gain is now based off of your Good Influence (from the third relic upgrade.) Keep accumulating Evil Power to get the milestones and more Evil Influence.
 
 > If you are stuck, make sure you aren't missing anything (e.g. can get another upgrade or Relic) and if that's not it, just come back a bit later, and your Evil Power will have accumulated offline, and you should be able to get further.
 
@@ -133,7 +137,7 @@ When you reset for a second War, you will unlock a new Gate of Evil challenge. T
 > When it seems that you can't get your Evil Power any higher, forgo Evil Power generation and try to maximize your Evil Influence and Relics to push for the rest of the Evil Influence upgrades. Once you get most of them, your Evil Power generation will shoot up again, allowing you to complete the challenge once you get all the upgrades.
 > 
 
-In the third War, you will start having to go to the Influences tab in War. This tab has rebuyables which boost your Good Influence and Evil Influence gain. In the fourth and fifth Wars, you will unlock another rebuyable each. If you get stuck, generate some more light, and make sure you didn't miss anything (e.g. never re-got the demon soul challenges.) After the fifth War, until the ninth War, there isn't really anything new, just keep getting more War rebuyables, generating more light etc.
+In the third War, you will start having to go to the Influences tab in War. This tab has rebuyables which boost your Good Influence and Evil Influence gain. In the fourth and fifth Wars, you will unlock another rebuyable each. If you get stuck, generate some more Light, and make sure you didn't miss anything (e.g. never re-got the demon soul challenges.) After the fifth War, until the ninth War, there isn't really anything new, just keep getting more War rebuyables, generating more Light etc.
 
 > When you get your ninth War, you will unlock another rebuyable, which boosts molecule gain. This won't seem very important yet, but it will soon.
 
@@ -149,10 +153,10 @@ Cellular Life consists of milestones, and rebuyables called Tissues. The later T
 
 The milestone for the eleventh War decreases the scaling of Relic Hoarding, which allows you to get more of them, and get closer to your twelfth War. The War milestones after that increase the cap on Power of Good, so make sure to buy that up to max again. At this point you should have the last Cellular Life milestone. If you don't, go get it right away. It automates Cellular Life gain, which is vital for what lies ahead. Once you get that milestone, spam Tissues and get more Wars. Once you get your eighteenth War, you can automate your Tissues, so you can finally relax.
 
-> Keep pushing until you get twenty-two Wars, because that milestone increases the max Power of Good by a lot. Once you achieve max of Power of Good again - if you get stuck - grind some more light.
+> Keep pushing until you get twenty-two Wars, because that milestone increases the max Power of Good by a lot. Once you achieve max of Power of Good again - if you get stuck - grind some more Light.
 
 Once you get your twenty-fourth War, you will unlock Protein, which is a new tab in Cellular Life. Protein is basically a mini-reset which converts your Cellular Life to Protein, which you can spend on some rebuyables. Keep getting more Protein, and make sure to check back at Wars once in a while. If you are unsure what rebuyables to buy, you can always use nerd mode to see the formulas. Eventually, you will reach thirty-six wars, and you will auto get Wars from then on from the milestone.
 
-> Your Protein scaling will start to get slower when you near sixty Wars, but when you reach it, you will unlock three more Protein rebuyables and unlock an autobuyer for Influences. At this point, you can focus solely on Protein (with occasionally grinding some more light.)
+> Your Protein scaling will start to get slower when you near sixty Wars, but when you reach it, you will unlock three more Protein rebuyables and unlock an autobuyer for Influences. At this point, you can focus solely on Protein (with occasionally grinding some more Light.)
 
 As you buy enough of the buyable "Passive Discovery" you will notice that it is less efficient to use the Protein mini-reset button than to just wait. From there on, the game becomes less active again, and you can relax until... ***no spoilers here! wait until I release it!***
