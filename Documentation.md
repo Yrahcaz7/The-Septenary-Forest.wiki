@@ -8,7 +8,7 @@ Take note that for challenges will have to add `doReset: true,` unless you don't
 
 An additional note: The Primordial Tree includes `rebuyables`, but internally these are really just `buyables`, with the text being displayed to the user saying `rebuyables` instead of `buyables`. Just a clarification.
 
-### the `color:` property
+### The `color:` property
 
 * Location: achievements and milestones.
 
@@ -16,7 +16,7 @@ An additional note: The Primordial Tree includes `rebuyables`, but internally th
 
 * Syntax: a string with a css color.
 
-### the `buttonText:` property
+### The `buttonText:` property
 
 * Location: challenges.
 
@@ -24,7 +24,7 @@ An additional note: The Primordial Tree includes `rebuyables`, but internally th
 
 * Syntax: an array - [`replace "Finish"`, `replace "Exit Early"`, `replace "Completed"`, `replace "Start"`]. [Falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy) values will be taken as you  want the default for that value.
 
-### the `doReset:` property
+### The `doReset:` property
 
 * Location: challenges.
 
@@ -32,7 +32,7 @@ An additional note: The Primordial Tree includes `rebuyables`, but internally th
 
 * Syntax: a boolean.
 
-### the `noAutoExit:` property
+### The `noAutoExit:` property
 
 * Location: challenges.
 
@@ -40,7 +40,7 @@ An additional note: The Primordial Tree includes `rebuyables`, but internally th
 
 * Syntax: a boolean.
 
-### the `onPrestigeIsAfterGain:` property
+### The `onPrestigeIsAfterGain:` property
 
 * Location: layers.
 
@@ -50,31 +50,39 @@ An additional note: The Primordial Tree includes `rebuyables`, but internally th
 
 # Break Eternity Functions
 
-note: all functions are written in code as Decimal.function(parameters)
+> Note: the syntax of all the functions is `Decimal.function(...parameters)`.
+>
+> Decimals can be created with `new Decimal(value)`. Above the normal number limit (`1.79e308`,) `value` has to be a string, not a number, or else it will be interpreted as `Infinity`.
 
 ## Format Conversions
 
 `fromComponents(sign, layer, mag)`, `fromMantissaExponent(mantissa, exponent)`
-> Converts various components to decimals. Can add **_noNormalize** to the end of the function name to not normalize the output.
+> Converts various components to decimals.
 
-`fromNumber(value)`, `fromString(value)`
-> Converts numbers and strings to decimals, respectively.
+`fromComponents_noNormalize(sign, layer, mag)`, `fromMantissaExponent_noNormalize(mantissa, exponent)`
+> Same as above, but does not normalize the output.
+
+`fromDecimal(value)`, `fromNumber(value)`, `fromString(value)`
+> Returns the value after converting it to a Decimal.
 
 `fromValue(value)`
-> Detects if it's a number or a string, then converts it to a decimal.
+> Same as above, but accepts any input type.
+
+`toNumber()`, `mantissaWithDecimalPlaces()`, `magnitudeWithDecimalPlaces()`, `toString()`, `toExponential()`, `toFixed()`, `toPrecision()`, `valueOf()`, `toJSON()`, `toStringWithDecimalPlaces()`
+> Returns the converted decimal for the type/format above.
 
 ## Basic Math
 
-`abs(value)`
+`abs()`
 > Absolute value for decimals.
 
-`neg(value)`, `negate(value)`, `negated(value)`
+`neg()`, `negate()`, `negated()`
 > Reverses the decimals' sign (positive to negative and vise versa).
 
-`sign(value)`, `sgn(value)`
+`sign()`, `sgn()`
 > For positive input, returns 1. For negative, returns -1. For positive and negative zeros, returns itself.
 
-`round(value)`, `floor(value)`, `ceil(value)`, `trunc(value)`
+`round()`, `floor()`, `ceil()`, `trunc()`
 > Normal rounding, rounding down, rounding up, and truncation, respectively.
 
 `add(value)`, `plus(value)`
@@ -86,11 +94,11 @@ note: all functions are written in code as Decimal.function(parameters)
 `mul(value)`, `multiply(value)`, `times(value)`
 > Multiplication for decimals.
 
-`div(value)`, `divide(value)`, `times(value)`
+`div(value)`, `divide(value)`, `divideBy(value)`, `dividedBy(value)`
 > Division for decimals.
 
-`recip(value)`, `reciprocal(value)`, `reciprocate(value)`
-> Find the reciprocal of a decimal.
+`recip()`, `reciprocal()`, `reciprocate()`
+> Find the reciprocal of the decimal.
 
 ## Comparators
 
@@ -100,7 +108,7 @@ note: all functions are written in code as Decimal.function(parameters)
 `cmpabs(value)`
 > The same as **cmp()** and **compare()** but absolute values the numbers before calculating
 
-`eq(value)`, `equal(value)`
+`eq(value)`, `equals(value)`
 > Returns true if the values are equal.
 
 `neq(value)`, `notEquals(value)`
@@ -139,10 +147,10 @@ note: all functions are written in code as Decimal.function(parameters)
 ## Advanced Math
 
 `log(value)`, `logarithm(value)`
-> Takes the logarithm (with a base of your choosing) of a decimal.
+> Takes the logarithm (with a base of your choosing) of the decimal.
 
 `ln()`, `log2()`, `log10()`
-> Takes the natural logarithm, base 2 logarithm, or base 10 logarithm of a decimal, respectively.
+> Takes the natural logarithm, base 2 logarithm, or base 10 logarithm of the decimal, respectively.
 
 `absLog10()`
 > The same as **log10()** but takes the absolute value of your input before calculating.
@@ -151,31 +159,31 @@ note: all functions are written in code as Decimal.function(parameters)
 > The same as **log10()** but if you input a negative number, it returns 0.
 
 `pow(value)`
-> Raises a decimal to the power of a value of your choosing.
+> Raises the decimal to the power of a value of your choosing.
 
 `exp()`, `sqr()`, `cube()`, `pow10()`
-> Raises a decimal to the power of e (the natural logarithm base), 2, 3, or 10, respectively.
+> Raises the decimal to the power of e (the natural logarithm base), 2, 3, or 10, respectively.
 
 `pow_base(value)`
-> Raises a value of your choosing to the power of a decimal.
+> Raises a value of your choosing to the power of the decimal.
 
 `root(value)`
-> Takes the root (with a base of your choosing) of a decimal.
+> Takes the root (with a base of your choosing) of the decimal.
 
 `sqrt()`, `cbrt()`
-> Takes the square (base 2) root, or the cube (base 3) root of a decimal, respectively.
+> Takes the square (base 2) root, or the cube (base 3) root of the decimal, respectively.
 
 `factorial()`
-> Takes the factorial of a decimal.
+> Takes the factorial of the decimal.
 
 `gamma()`
-> Takes the gamma function of a decimal.
+> Takes the gamma function of the decimal.
 
 `lngamma()`
 > Is literally just **gamma()** taken to the natural logarithm.
 
 `tetrate(height = 2, payload = 1)`, `iteratedexp(height = 2, payload = 1)`
-> Raises a decimal to the power of itself (height) times in a row.
+> Raises the decimal to the power of itself (height) times in a row.
 >
 > If the payload is not 1, then it is 'iterated exponentiation', the result of exping (payload) to base (decimal) (height) times.
 
@@ -193,7 +201,7 @@ note: all functions are written in code as Decimal.function(parameters)
 > The same as **slog()** but always has a base of 2.
 
 `layeradd(diff, base)`
-> Adds layers to a Decimal, even fractional layers (can also subtract if you enter a negative number),
+> Adds layers to the Decimal, even fractional layers (can also subtract if you enter a negative number),
 >
 > like adding 'diff' to the number's slog (base) representation.
 >
@@ -228,7 +236,7 @@ note: all functions are written in code as Decimal.function(parameters)
 `tanh()`, `atanh()`
 > Hyperbolic tangent and inverse hyperbolic tangent function for decimals.
 
-## Special formulas:
+## Special Formulas
 
 `affordGeometricSeries(resourcesAvailable, priceStart, priceRatio, currentOwned)`
 > If you're willing to spend (resourcesAvailable), and you want to buy something with multiplicatively increasing cost each purchase, how much of it can you buy?
@@ -255,4 +263,4 @@ note: all functions are written in code as Decimal.function(parameters)
 >
 > the lowest efficiency score is the better one to purchase.
 
-If anything on this page is inaccurate, please report an issue.
+If anything on this page is inaccurate, please report an [Issue](https://github.com/Yrahcaz7/The-Primordial-Tree/issues/new/choose).
