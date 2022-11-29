@@ -8,6 +8,14 @@ Take note that for challenges will have to add `doReset: true,` unless you don't
 
 An additional note: The Primordial Tree includes `rebuyables`, but internally these are really just `buyables`, with the text being displayed to the user saying `rebuyables` instead of `buyables`. Just a clarification.
 
+### The `endPoints` constant
+
+* Location: global scope (preferably in mod.js)
+
+* Effect: overrides the `isEndgame()` function by defining an amount of base points you need to win the game. Also displays this amount along with your point name in the info tab if you choose to use it. Very handy if you don't need a complicated endgame trigger condition.
+
+* Syntax: a Decimal.
+
 ### The `color:` property
 
 * Location: achievements and milestones.
