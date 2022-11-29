@@ -159,4 +159,4 @@ Once you get your twenty-fourth War, you will unlock Protein, which is a new tab
 
 > Your Protein scaling will start to get slower when you near sixty Wars, but when you reach it, you will unlock three more Protein rebuyables and unlock an autobuyer for Influences. At this point, you can focus solely on Protein (with occasionally grinding some more Light.)
 
-As you buy enough of the buyable "Passive Discovery" you will notice that it is less efficient to use the Protein mini-reset button than to just wait. From there on, the game becomes less active again, and you can relax until... ***no spoilers here! wait until I release it!***
+As you buy enough of the buyable "Passive Discovery" you will notice that it is less efficient to use the Protein mini-reset button than to just wait. From there on, the game becomes less active again. Just keep getting more protein rebuyables, until you achieve the sixty-four wars milestone, which will further boost your passive Protein gain (and disable the Protein mini-reset button because it's now useless.) At this point, you will reach the current endgame fairly soon, at `e166,666,666` points.
