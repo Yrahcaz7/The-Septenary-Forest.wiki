@@ -159,4 +159,18 @@ Once you get your twenty-fourth War, you will unlock Protein, which is a new tab
 
 > Your Protein scaling will start to get slower when you near sixty Wars, but when you reach it, you will unlock three more Protein rebuyables and unlock an autobuyer for Influences. At this point, you can focus solely on Protein (with occasionally grinding some more Light.)
 
-As you buy enough of the buyable "Passive Discovery" you will notice that it is less efficient to use the Protein mini-reset button than to just wait. From there on, the game becomes less active again. Just keep getting more protein rebuyables, until you achieve the sixty-four wars milestone, which will further boost your passive Protein gain (and disable the Protein mini-reset button because it's now useless.) At this point, you will reach the current endgame fairly soon, at `e166,666,666` points.
+As you buy enough of the rebuyable "Passive Discovery" you will notice that it is less efficient to use the Protein mini-reset button than to just wait. From there on, the game becomes less active again. Just keep getting more protein rebuyables until you achieve the sixty-four Wars milestone, which will further boost your passive Protein gain (and disable the Protein mini-reset button because it's now useless.) Lastly, the sixty-seven Wars milestone will improve some effect formulas, allowing you to get through that last push to seventy Wars, allowing you to do a Chaos reset.
+
+***
+
+### CHAOS
+
+Chaos resets a lot of things. Overall, Chaos will probably remind you of Wars. From the first Chaos milestone, you will keep Wars equal to your Chaos, which is incredibly useful. Just grind your way back up to where you were before, like you did with Wars. The cost reduction on Innate Evil from the first Chaos milestone, combined with Chaos' effects, will allow you to barely reach the seventy-five Wars you need to do your next Chaos reset. After that, it gets a bit more exiting.
+
+> Remember to check for anything you missed if your progression gets suspiciously slow. One common thing to miss is challenges, so make sure to check the Demon Soul and Evil Influence challenges.
+
+The second Chaos milestone will let you keep your War milestones on reset, which speeds up progression by a lot. It also unlocks The Tides, which are challenges. Enter the first one, Tide of Evil, as soon as you unlock it, because you need the completion award to get your third Chaos. In the challenge, you will not be able to access Good Influence in any way, however, your Demon Soul and Evil Influence gain are boosted. It isn't too complicated, and you should be able to finish it without too much trouble.
+
+> The Tides are repeatable challenges, but you should not go into Tide of Evil a second time yet, because the goal increases sharply on each completion. Just work your way back up like you have before.
+
+Once you get your third Chaos, you are finally free of having to wait for the Good Influence rebuyables to be autobought, from the effect of the third Chaos milestone. After that, it is impossible to get a fourth Chaos, and you reach the current endgame at `e210,000,000` points.
