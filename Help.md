@@ -171,8 +171,10 @@ Chaos resets a lot of things. Overall, Chaos will probably remind you of Wars. F
 
 The second Chaos milestone will let you keep your War milestones on reset, which speeds up progression by a lot. It also unlocks The Tides, which are challenges. Enter the first one, Tide of Evil, as soon as you unlock it, because you need the completion award to get your third Chaos. In the challenge, you will not be able to access Good Influence in any way, however, your Demon Soul and Evil Influence gain are boosted. It isn't too complicated, and you should be able to finish it without too much trouble.
 
-> The Tides are repeatable challenges, but you should not go into Tide of Evil a second time yet, because the goal increases sharply on each completion. Just work your way back up like you have before.
+> The Tides are repeatable challenges, but you cannot complete any a second time yet. The explanation about the completion limits is in The Tides tab.
 
 Once you get your third Chaos, you are finally free of having to wait for the Good Influence rebuyables to be autobought, from the effect of the third Chaos milestone. That milestone also unlocks another Tide, Tide of Good. Tide of Good isn't that hard, just make sure that you don't miss anything, like normal. You will most likely get stuck near the end, but you get get that last bit more by grinding more Light and Protein. The fourth Chaos milestone lets you keep molecule milestones on reset, which will greatly speed up your runs.
 
-> You will reach the current endgame at your fourth Chaos, at `e255,000,000` points.
+> The fourth Chaos allows you to complete Tides an additional time, so go and complete Tide of Evil again. With that, you can get your fifth Chaos. The fifth Chaos milestone lets you keep evil influence challenge completions.
+
+The fifth Chaos is currently the end, at `e312,500,000` points.
