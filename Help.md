@@ -173,4 +173,6 @@ The second Chaos milestone will let you keep your War milestones on reset, which
 
 > The Tides are repeatable challenges, but you should not go into Tide of Evil a second time yet, because the goal increases sharply on each completion. Just work your way back up like you have before.
 
-Once you get your third Chaos, you are finally free of having to wait for the Good Influence rebuyables to be autobought, from the effect of the third Chaos milestone. After that, it is impossible to get a fourth Chaos, and you reach the current endgame at `e210,000,000` points.
+Once you get your third Chaos, you are finally free of having to wait for the Good Influence rebuyables to be autobought, from the effect of the third Chaos milestone. That milestone also unlocks another Tide, Tide of Good. Tide of Good isn't that hard, just make sure that you don't miss anything, like normal. You will most likely get stuck near the end, but you get get that last bit more by grinding more Light and Protein. The fourth Chaos milestone lets you keep molecule milestones on reset, which will greatly speed up your runs.
+
+> You will reach the current endgame at your fourth Chaos, at `e255,000,000` points.
