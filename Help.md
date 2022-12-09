@@ -169,7 +169,7 @@ Chaos resets a lot of things. Overall, Chaos will probably remind you of Wars. F
 
 > Remember to check for anything you missed if your progression gets suspiciously slow. One common thing to miss is challenges, so make sure to check the Demon Soul and Evil Influence challenges.
 
-The second Chaos milestone will let you keep your War milestones on reset, which speeds up progression by a lot. It also unlocks The Tides, which are challenges. Enter the first one, Tide of Evil, as soon as you unlock it, because you need the completion award to get your third Chaos. In the challenge, you will not be able to access Good Influence in any way, however, your Demon Soul and Evil Influence gain are boosted. It isn't too complicated, and you should be able to finish it without too much trouble.
+The second Chaos milestone will let you keep your War milestones on reset, and also unlock more automation, which speeds up progression by a lot. It also unlocks The Tides, which are challenges. Enter the first one, Tide of Evil, as soon as you unlock it, because you need the completion award to get your third Chaos. In the challenge, you will not be able to access Good Influence in any way, however, your Demon Soul and Evil Influence gain are boosted. It isn't too complicated, and you should be able to finish it without too much trouble.
 
 > The Tides are repeatable challenges, but you cannot complete any a second time yet. The explanation about the completion limits is in The Tides tab.
 
@@ -177,4 +177,6 @@ Once you get your third Chaos, you are finally free of having to wait for the Go
 
 > The fourth Chaos allows you to complete Tides an additional time, so go and complete Tide of Evil again. With that, you can get your fifth Chaos. The fifth Chaos milestone lets you keep evil influence challenge completions.
 
-The fifth Chaos is currently the end, at `e312,500,000` points.
+You can complete Tide of Good a second time at four or five Chaos, but you will need it to get your sixth Chaos. You should be starting to get the hang of it by now. Go and complete both of The Tides a third time, and build up to your eighth Chaos. Right now, you can't complete Tide of Evil a fourth time, so just do Tide of Good. The requirement to finish Tide of Good will seem absurd, but you keep enough Wars on Chaos resets now to start getting Cellular Life and Protein in The Tides, which allows you to get much further.
+
+> At your ninth Chaos, you will reach the current endgame, `e500,000,000` points.
