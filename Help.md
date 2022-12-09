@@ -177,6 +177,8 @@ Once you get your third Chaos, you are finally free of having to wait for the Go
 
 > The fourth Chaos allows you to complete Tides an additional time, so go and complete Tide of Evil again. With that, you can get your fifth Chaos. The fifth Chaos milestone lets you keep evil influence challenge completions.
 
-You can complete Tide of Good a second time at four or five Chaos, but you will need it to get your sixth Chaos. You should be starting to get the hang of it by now. Go and complete both of The Tides a third time, and build up to your eighth Chaos. Right now, you can't complete Tide of Evil a fourth time, so just do Tide of Good. The requirement to finish Tide of Good will seem absurd, but you keep enough Wars on Chaos resets now to start getting Cellular Life and Protein in The Tides, which allows you to get much further.
+You can complete Tide of Good a second time at four or five Chaos, but you will need it to get your sixth Chaos. You should be starting to get the hang of it by now. Go and complete both of The Tides a third time, and build up to your eighth Chaos. Then, go complete both of The Tides a fourth time. The requirement to finish Tide of Good will seem absurd, but you keep enough Wars on Chaos resets now to start getting Cellular Life and Protein in Tide of Good, which allows you to get much further.
 
-> At your ninth Chaos, you will reach the current endgame, `e500,000,000` points.
+> After you get your ninth Chaos, the amount of Wars you need for the next Chaos will start scaling twice as fast.
+
+Once you reach ten Chaos... something new will unlock (once I add it.)
