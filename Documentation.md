@@ -8,59 +8,39 @@ Take note that for challenges will have to add `doReset: true,` unless you don't
 
 An additional note: The Primordial Tree includes `rebuyables`, but internally these are really just `buyables`, with the text being displayed to the user saying `rebuyables` instead of `buyables`. Just a clarification.
 
-### The `endPoints` constant
+### `endPoints: Decimal`
 
-* Location: global scope (preferably in mod.js)
+**This is a constant variable (located in mod.js).** It overrides the `isEndgame()` function by defining an amount of base points you need to win the game. Also displays this amount along with your point name in the info tab if you choose to use it. Very handy if you don't need a complicated endgame trigger condition.
 
-* Effect: overrides the `isEndgame()` function by defining an amount of base points you need to win the game. Also displays this amount along with your point name in the info tab if you choose to use it. Very handy if you don't need a complicated endgame trigger condition.
+### `color: string`
 
-* Syntax: a Decimal.
+**This is a property you can put on an achievement or a milestone.** It overrides the default color of that achievement or milestone.
 
-### The `color:` property
+### `buttonText: [string, string, string, string]`
 
-* Location: achievements and milestones.
+**This is a property you can put on a challenge.** It overrides the default button text on the challenge. The array's syntax is [`replace "Finish"`, `replace "Exit Early"`, `replace "Completed"`, `replace "Start"`]. [Falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy) values will be taken as you  want the default for that value.
 
-* Effect: overrides the default color of that achievement or milestone.
+### `doReset: boolean`
 
-* Syntax: a string with a css color.
+**This is a property you can put on a challenge.** If true, it makes the challenge do a reset of its layer on enter and exit.
 
-### The `buttonText:` property
+### `noAutoExit: boolean`
 
-* Location: challenges.
+**This is a property you can put on a challenge.** If true, it makes you not exit the challenge on any prestiges (normally, when you do a prestige at or above the row the active challenge is in, it automatically exits it.)
 
-* Effect: overrides the default button text on that challenge. 
+### `onPrestigeIsAfterGain: boolean`
 
-* Syntax: an array - [`replace "Finish"`, `replace "Exit Early"`, `replace "Completed"`, `replace "Start"`]. [Falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy) values will be taken as you  want the default for that value.
+**This is a property you can put on a layer.** If true, it makes the `onPrestige()` function of that layer trigger after prestige resource gain but before resetting anything. A very technical property, only to be used in specific cases.
 
-### The `doReset:` property
+### `hasBuyable(layer, id)`
 
-* Location: challenges.
-
-* Effect: makes the challenge do a reset of its layer on enter and exit.
-
-* Syntax: a boolean.
-
-### The `noAutoExit:` property
-
-* Location: challenges.
-
-* Effect: makes you not exit the challenge on any prestiges (normally, when you do a prestige at or above the row the active challenge is in, it automatically exits it.)
-
-* Syntax: a boolean.
-
-### The `onPrestigeIsAfterGain:` property
-
-* Location: layers.
-
-* Effect: makes the `onPrestige(gain)` function of that layer trigger after prestige resource gain but before resetting anything. A very technical property, only to be used in specific cases.
-
-* Syntax: a boolean.
+**This is a function that can be used anywhere.** It should be used like the other `hasFeature()` functions. Returns true if you have more than 0 of the specified buyable, else returns false. Also always returns false when its layer is deactivated.
 
 # Break Eternity Functions
 
 > Note: the syntax of all the functions is `Decimal.function(...parameters)`.
 >
-> Decimals can be created with `new Decimal(value)`. Above the normal number limit (`1.79e308`,) `value` has to be a string, not a number, or else it will be interpreted as `Infinity`.
+> Decimals can be created with `new Decimal(value)`. Above the normal number limit (`1.79e308`), `value` has to be a string, not a number, or else it will be interpreted as `Infinity`.
 
 ## Format Conversions
 
