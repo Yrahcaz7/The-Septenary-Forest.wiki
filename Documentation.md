@@ -34,7 +34,19 @@ An additional note: The Primordial Tree includes `rebuyables`, but internally th
 
 ### `hasBuyable(layer, id)`
 
-**This is a function that can be used anywhere.** It should be used like the other `hasFeature()` functions. Returns true if you have more than 0 of the specified buyable, else returns false. Also always returns false when its layer is deactivated.
+**This is a function that can be used anywhere.** This should be used like the other `hasFeature()` functions. Returns true if you have more than 0 of the specified buyable, else returns false. Also always returns false when its layer is deactivated.
+
+### `overrideTooltip(layer)`
+
+**This is a global function.** What this function returns overrides all tree node tooltips. You can use the layer parameter to make it only apply to certain layers. If it returns a [falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy) value, however, it will use the default.
+
+### `overridePointDisplay()`
+
+**This is a global function.** What this function returns overrides the point display at the top of the page. Any extra display things will still be displayed; this just replaces the point and point per second display. If it returns a [falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy) value, however, it will use the default.
+
+### `overrideTreeNodeClick(layer)`
+
+**This is a global function.** This function should return another function, which overrides what happens when you click on a tree node. If it does not return a function, it will use the default (which, if it is a layer, is going to that layer's tab).
 
 # Break Eternity Functions
 
