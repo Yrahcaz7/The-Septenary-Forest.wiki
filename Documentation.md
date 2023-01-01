@@ -1,5 +1,7 @@
 # Custom TMT features
 
+**Note: this section is currently being moved/changed/reformatted/updated/etc.**
+
 These are here in case you want to fork this repository to make your own TPT mod.
 
 In that case, these extra features not available in normal TMT will be available for use.
