@@ -183,6 +183,8 @@ You can complete Tide of Good a second time at four or five Chaos, but you will 
 
 Once you reach ten Chaos, you should push for more Cellular Life, because once you get ten thousand, you can unlock Multicellular Organisms. (Phew, that name is a mouthful.)
 
+***
+
 ### MULTICELLULAR ORGANISMS
 
 Resetting for Multicellular Organisms actually... doesn't reset anything. (The name is long, so let's just call it Organisms from now on.) Once you get your first Organism, you will notice something odd. There's not much of anything in either of the tabs. That is because the main feature of the Organisms layer is Assimilation. If you have played TPT, you will notice that it resembles Mastery. However, don't worry, it's (hopefully) not as grind-y and annoying. You should immediately start your first Assimilation search, and start Assimilating Essence.
