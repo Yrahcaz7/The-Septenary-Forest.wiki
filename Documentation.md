@@ -1,54 +1,8 @@
-# Custom TMT features
+# Custom TMT Features
 
-**Note: this section is currently being moved/changed/reformatted/updated/etc.**
+**IMPORTANT: this section has been moved to the [`documentation`](https://github.com/Yrahcaz7/The-Primordial-Tree/tree/master/documentation) folder**
 
-These are here in case you want to fork this repository to make your own TPT mod.
-
-In that case, these extra features not available in normal TMT will be available for use.
-
-Take note that for challenges will have to add `doReset: true,` unless you don't want a reset of that layer to happen when you enter the challenge.
-
-An additional note: The Primordial Tree includes `rebuyables`, but internally these are really just `buyables`, with the text being displayed to the user saying `rebuyables` instead of `buyables`. Just a clarification.
-
-### `endPoints: Decimal`
-
-**This is a constant variable (located in mod.js).** It overrides the `isEndgame()` function by defining an amount of base points you need to win the game. Also displays this amount along with your point name in the info tab if you choose to use it. Very handy if you don't need a complicated endgame trigger condition.
-
-### `color: string`
-
-**This is a property you can put on an achievement or a milestone.** It overrides the default color of that achievement or milestone.
-
-### `buttonText: [string, string, string, string]`
-
-**This is a property you can put on a challenge.** It overrides the default button text on the challenge. The array's syntax is [`replace "Finish"`, `replace "Exit Early"`, `replace "Completed"`, `replace "Start"`]. [Falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy) values will be taken as you  want the default for that value.
-
-### `doReset: boolean`
-
-**This is a property you can put on a challenge.** If true, it makes the challenge do a reset of its layer on enter and exit.
-
-### `noAutoExit: boolean`
-
-**This is a property you can put on a challenge.** If true, it makes you not exit the challenge on any prestiges (normally, when you do a prestige at or above the row the active challenge is in, it automatically exits it.)
-
-### `onPrestigeIsAfterGain: boolean`
-
-**This is a property you can put on a layer.** If true, it makes the `onPrestige()` function of that layer trigger after prestige resource gain but before resetting anything. A very technical property, only to be used in specific cases.
-
-### `hasBuyable(layer, id)`
-
-**This is a function that can be used anywhere.** This should be used like the other `hasFeature()` functions. Returns true if you have more than 0 of the specified buyable, else returns false. Also always returns false when its layer is deactivated.
-
-### `overrideTooltip(layer)`
-
-**This is a global function.** What this function returns overrides all tree node tooltips. You can use the layer parameter to make it only apply to certain layers. If it returns a [falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy) value, however, it will use the default.
-
-### `overridePointDisplay()`
-
-**This is a global function.** What this function returns overrides the point display at the top of the page. Any extra display things will still be displayed; this just replaces the point and point per second display. If it returns a [falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy) value, however, it will use the default.
-
-### `overrideTreeNodeClick(layer)`
-
-**This is a global function.** This function should return another function, which overrides what happens when you click on a tree node. If it does not return a function, it will use the default (which, if it is a layer, is going to that layer's tab).
+Clarification: The Primordial Tree includes `rebuyables`, but internally these are really just `buyables`, with the text being displayed to the user saying `rebuyables` instead of `buyables`.
 
 # Break Eternity Functions
 
