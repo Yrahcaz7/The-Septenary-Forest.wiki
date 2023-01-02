@@ -185,8 +185,16 @@ Once you reach ten Chaos, you should push for more Cellular Life, because once y
 
 ### MULTICELLULAR ORGANISMS
 
-Resetting for Multicellular Organisms actually... doesn't reset anything. (The name is long, so let's just call it Organisms from now on.) Once you get your first Organism, you will notice something odd. There's not much of anything in either of the tabs. That is because the feature of the Organisms layer is Assimilation. If you have played TPT, you will notice that it resembles Mastery. However, don't worry, it's (hopefully) not as grind-y and annoying. You should immediately start your first Assimilation search, and start Assimilating Essence.
+Resetting for Multicellular Organisms actually... doesn't reset anything. (The name is long, so let's just call it Organisms from now on.) Once you get your first Organism, you will notice something odd. There's not much of anything in either of the tabs. That is because the main feature of the Organisms layer is Assimilation. If you have played TPT, you will notice that it resembles Mastery. However, don't worry, it's (hopefully) not as grind-y and annoying. You should immediately start your first Assimilation search, and start Assimilating Essence.
 
 > Assimilating Essence isn't all that hard, just keep buying more rebuyables and upgrades, and resetting for more Essence. After you max everything, you are only a short push away from completing the Assimilation. The rewards from Assimilations can be seen in the Rewards subtab.
 
-You can't Assimilate Cores yet, but that's coming soon!
+Keep completing more Tide of Good more times, and build up to seventeen Chaos. Then, push for more Cellular Life (you should be able to get another Organism by doing that) and start Assimilating Cores. Assimilating Cores won't be too difficult; if you get stuck you should push for more Essence. That usually helps more than grinding Core resets. If you get stuck after the passive core generation, double-check that you got all the upgrades and buyables you could.
+
+> By the way, if you didn't already know, you can press and hold a rebuyable to buy it repeatedly. A lot more efficient than just clicking, especially for large amounts of rebuyables.
+
+After Assimilating Cores, go get the nineteen Chaos milestone, which will drastically speed up your runs. At this point you can get the sixth Tide of Evil completion, though getting a couple more Chaos will make it faster. The Chaos runs may seem to take a while, but it's not as long as it seems. At this point they will only take a couple minutes each. Additionally, when you hit the twenty-four Chaos milestone, those runs will get even faster.
+
+> Once you have the twenty-four Chaos milestone, you can complete Tide of Evil again. At this point, the Tide of Good reward starts barely increasing upon more completions, however, you should still complete it more because its effect is exponentiation.
+
+Keep pushing until you get your twenty-fifth Chaos. At this point, Assimilating Quarks will be added, but it isn't available yet.
