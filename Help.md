@@ -199,4 +199,8 @@ After Assimilating Cores, go get the nineteen Chaos milestone, which will drasti
 
 > Once you have the twenty-four Chaos milestone, you can complete Tide of Evil again. At this point, the Tide of Good reward starts barely increasing upon more completions, however, you should still complete it more because its effect is exponentiation.
 
-Keep pushing until you get your twenty-fifth Chaos. At this point, Assimilating Quarks will be added, but it isn't available yet.
+Keep pushing until you get your twenty-fifth Chaos. After pushing a bit more, you will be able to get your third Organism. If you get stuck and are sure you didn't miss anything, just go offline for a bit and you should be able to start Assimilating Quarks. If you get stuck in the Assimilation, make sure you have bought as many Empowered Cores as possible. Upon finishing the Assimilation, you will be able to unlock a new tab, called The Decipherer. Basically all you need to do is buy as many rebuyables as you can.
+
+> Keep going and get another Chaos, which will unlock even more Quark upgrades and another Quark rebuyable. Keep resetting for more Chaos, and make sure you have all the Tide of Good completions. At twenty-eight Chaos, you will get another milestone, further speeding up your runs.
+
+At twenty-nine Chaos, you should be able to push for enough Cellular Life to get another Organism. The next Assimilation is not implemented yet.
