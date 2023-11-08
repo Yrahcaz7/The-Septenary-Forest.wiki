@@ -26,7 +26,7 @@ It is best to build up to gaining 5 Quarks before doing your first Quark reset, 
 
 ### SUBATOMIC PARTICLES
 
-First, buy one of the rebuyables, preferably Neutrons. Next, push your way back up, and then buy either a Proton, Electron or another Neutron. After that, keep buying more Neutrons, and when you can't, buy some Protons and Electrons instead. When you get 3 Subatomic Particles, make sure to buy the new quark upgrades when you can. If you get all of the rebuyables up to when they cost 6, then you can either buy them again, or try to unlock Hexes. Either option might need a bit of grinding or pushing to get.
+First, buy one of the rebuyables, preferably Neutrons. Next, push your way back up, and then buy either a Proton, Electron or another Neutron. After that, keep buying more Neutrons, and when you can't, buy some Protons and Electrons instead. When you get 3 Subatomic Particles, make sure to buy the new quark upgrades when you can. If you get all of the rebuyables up to when they cost 6, you can either buy them again, or try to unlock Hexes. Either option might need a bit of grinding or pushing to get.
 
 ***
 
@@ -209,6 +209,6 @@ At twenty-nine Chaos, you should be able to push for enough Cellular Life to get
 
 Keep going until you get the thirty-three Chaos milestone, which allows for many more Multicellular Organisms. Once you get seven Organisms, you can start Assimilating Hexes. The same drill as Assimilating Subatomic Particles, except you should aim for the Hex milestones as early as you can because those will drastically speed up your resets. Once you finish Assimilating Hexes, you should aim to purchase the new last Hex upgrade, True Hexes. This unlocks a new tab called The Breaker. On this tab, you can break limits of things at the price of your Evil Influence gain. It is always worth it unless you need a lot of Evil Influence or Evil Power for something specific.
 
-> If you get stuck on the Tide of Good challenges, you should be able to get another Chaos. Once you get to thirty-eight Chaos, runs become slightly faster still and once you get all the Tide of Good completions you can, you should be able to get eleven Organisms.
+> If you get stuck on the Tide of Good challenges, you should be able to get another Chaos. Once you get to thirty-eight Chaos, runs become slightly faster still and once you get all the Tide of Good completions you can, you should be able to get twelve Organisms.
 
-The next Assimilation (at eleven Organisms) is not implemented yet.
+The next Assimilation (at twelve Organisms) is not implemented yet.
