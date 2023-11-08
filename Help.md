@@ -191,7 +191,7 @@ Resetting for Multicellular Organisms actually... doesn't reset anything. (The n
 
 > Assimilating Essence isn't all that hard, just keep buying more rebuyables and upgrades, and resetting for more Essence. After you max everything, you are only a short push away from completing the Assimilation. The rewards from Assimilations can be seen in the Rewards subtab.
 
-Keep completing more Tide of Good more times, and build up to seventeen Chaos. Then, push for more Cellular Life (you should be able to get another Organism by doing that) and start Assimilating Cores. Assimilating Cores won't be too difficult; if you get stuck you should push for more Essence. That usually helps more than grinding Core resets. If you get stuck after the passive core generation, double-check that you got all the upgrades and buyables you could.
+Keep completing Tide of Good more times, and build up to seventeen Chaos. Then, push for more Cellular Life (you should be able to get another Organism by doing that) and start Assimilating Cores. Assimilating Cores won't be too difficult; if you get stuck you should push for more Essence. That usually helps more than grinding Core resets. If you get stuck after the passive core generation, double-check that you got all the upgrades and rebuyables you could.
 
 > By the way, if you didn't already know, you can press and hold a rebuyable to buy it repeatedly. A lot more efficient than just clicking, especially for large amounts of rebuyables.
 
@@ -201,6 +201,14 @@ After Assimilating Cores, go get the nineteen Chaos milestone, which will drasti
 
 Keep pushing until you get your twenty-fifth Chaos. After pushing a bit more, you will be able to get your third Organism. If you get stuck and are sure you didn't miss anything, just go offline for a bit and you should be able to start Assimilating Quarks. If you get stuck in the Assimilation, make sure you have bought as many Empowered Cores as possible. Upon finishing the Assimilation, you will be able to unlock a new tab, called The Decipherer. Basically all you need to do is buy as many rebuyables as you can.
 
-> Keep going and get another Chaos, which will unlock even more Quark upgrades and another Quark rebuyable. Keep resetting for more Chaos, and make sure you have all the Tide of Good completions. At twenty-eight Chaos, you will get another milestone, further speeding up your runs.
+> Getting another Chaos at this point will unlock even more Quark upgrades and another Quark rebuyable. Keep resetting for more Chaos, and make sure you have all the Tide of Good completions. At twenty-eight Chaos, you will get another milestone, further speeding up your runs.
 
-At twenty-nine Chaos, you should be able to push for enough Cellular Life to get another Organism. The next Assimilation is not implemented yet.
+At twenty-nine Chaos, you should be able to push for enough Cellular Life to get another Organism. Then you can begin Assimilating Subatomic Particles. This Assimilation is not that much different from the previous ones. Just make sure you don't keep doing many small Subatomic Particle resets, because that is very inefficient. Since you can bulk Subatomic Particles, you should try to get as many per reset as possible, even if it makes each run take a bit longer. If you get stuck on the last few upgrades, just make sure you have everything possible and wait a little bit.
+
+> The last new upgrade from Assimilating Subatomic Particles, Particle of the Flow, is very strong and should allow you to get many more Chaos. Keep getting more Tide of Good completions, which do much more after you get the thirty Chaos milestone.
+
+Keep going until you get the thirty-three Chaos milestone, which allows for many more Multicellular Organisms. Once you get seven Organisms, you can start Assimilating Hexes. The same drill as Assimilating Subatomic Particles, except you should aim for the Hex milestones as early as you can because those will drastically speed up your resets. Once you finish Assimilating Hexes, you should aim to purchase the new last Hex upgrade, True Hexes. This unlocks a new tab called The Breaker. On this tab, you can break limits of things at the price of your Evil Influence gain. It is always worth it unless you need a lot of Evil Influence or Evil Power for something specific.
+
+> If you get stuck on the Tide of Good challenges, you should be able to get another Chaos. Once you get to thirty-eight Chaos, runs become slightly faster still and once you get all the Tide of Good completions you can, you should be able to get eleven Organisms.
+
+The next Assimilation (at eleven Organisms) is not implemented yet.
