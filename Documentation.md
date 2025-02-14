@@ -1,8 +1,8 @@
 # Custom TMT Features
 
-**IMPORTANT: this section has been moved to the [`documentation`](https://github.com/Yrahcaz7/The-Primordial-Tree/tree/master/documentation) folder**
+**IMPORTANT: this section has been moved to the [`docs` folder](https://github.com/Yrahcaz7/The-Primordial-Tree/tree/master/docs)**
 
-Clarification: The Primordial Tree includes `rebuyables`, but internally these are really just `buyables`, with the text being displayed to the user saying `rebuyables` instead of `buyables`.
+Clarification: The Primordial Tree includes `rebuyables`, but internally these are really just `buyables`, with the text being displayed to the user saying "rebuyables" instead of "buyables".
 
 # Break Eternity Functions
 
@@ -219,4 +219,4 @@ Clarification: The Primordial Tree includes `rebuyables`, but internally these a
 >
 > the lowest efficiency score is the better one to purchase.
 
-If anything on this page is inaccurate, please report an [Issue](https://github.com/Yrahcaz7/The-Primordial-Tree/issues/new/choose).
+If anything on this page is inaccurate, please report an [issue](https://github.com/Yrahcaz7/The-Primordial-Tree/issues/new/choose).
