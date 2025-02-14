@@ -1,14 +1,14 @@
-Below are some tips for progressing in the game. (WARNING: there may be spoilers.)
+Below are some tips for progressing in The Primordial Tree. (This obviously means that there are spoilers.)
 
-> Note: there may be slight inaccuracies due to the major rebalancing, but it will still be generally correct.
+> Note: there may be slight inaccuracies due to the major rebalancing, but it should still be generally correct.
 >
-> If there is something majorly off, please open an [Issue](https://github.com/Yrahcaz7/The-Primordial-Tree/issues/new/choose). If you are not sure how to, check [Here](https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-an-issue).
+> If there is something majorly off, please open an [issue](https://github.com/Yrahcaz7/The-Primordial-Tree/issues/new/choose).
 
 ***
 
 ### ESSENCE
 
-Do resets, buy Essence upgrades & rebuyables, and let your Points grow. There really isn't much to this phase of the game.
+Do resets, buy Essence upgrades and rebuyables, and let your Points grow. There really isn't much to this phase of the game.
 
 ***
 
@@ -211,4 +211,4 @@ Keep going until you get the thirty-three Chaos milestone, which allows for many
 
 > If you get stuck on the Tide of Good challenges, you should be able to get another Chaos. Once you get to thirty-eight Chaos, runs become slightly faster still and once you get all the Tide of Good completions you can, you should be able to get twelve Organisms.
 
-The next Assimilation (at twelve Organisms) is not implemented yet.
+Once you get twelve Organisms, you can start the next Assimilation.
