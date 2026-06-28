@@ -14,67 +14,129 @@ Do resets, buy Essence upgrades and rebuyables, and let your Points grow. There 
 
 ### CORES
 
-Once you unlock Cores, buy one of each rebuyable first. Then, keep building up your essence and buying more Core rebuyables. (The second one has a harsher cost scaling, but its effect is exponential.) Once you unlock Core upgrades, don't buy them right away. Keep building up your Essence and Cores until you have over twice as much the cost. Also, when you get enough Essence to unlock Quarks, don't get it right away. Buy the third core upgrade first, as it increases Quark gain.
+Once you unlock Cores, buy one of each rebuyable first.
+Then, keep building up your essence and buying more Core rebuyables.
+(The second one has a harsher cost scaling, but its effect is exponential.)
+
+Once you unlock Core upgrades, don't buy them right away.
+Keep building up your Essence and Cores until you have over twice the amount it costs.
+Also, when you get enough Essence to unlock Quarks, don't get it right away.
+Buy the third core upgrade first, as it increases Quark gain.
 
 ***
 
 ### QUARKS
 
-It is best to build up to gaining 5 Quarks before doing your first Quark reset, so you unlock the new essence upgrades. This also allows you to buy Quark Power and subsequent upgrades, with 2 quarks remaining. After that, just keep building up Essence and Cores, and get more Essence and Quark upgrades. When you get close to getting a milestone, keep pushing a bit more to get it, because their effects are extremely useful. As soon as you unlock Subatomic Particles, you should perform a Subatomic Particle reset. Grinding more Quarks is useless until you get the milestone that allows you to buy max Subatomic Particles.
+It is best to build up to gaining 5 Quarks before doing your first Quark reset, so you unlock the new essence upgrades.
+This also allows you to buy the first two upgrades, with 2 quarks remaining.
+After that, just keep building up Essence and Cores, and get more Essence and Quark upgrades.
+
+When you get close to getting a milestone, keep pushing a bit more to get it, because their effects are extremely useful.
+As soon as you unlock Subatomic Particles, you should perform a Subatomic Particle reset.
+Grinding more Quarks is useless until you get the milestone that allows you to buy max Subatomic Particles.
 
 ***
 
 ### SUBATOMIC PARTICLES
 
-First, buy one of the rebuyables, preferably Neutrons. Next, push your way back up, and then buy either a Proton, Electron or another Neutron. After that, keep buying more Neutrons, and when you can't, buy some Protons and Electrons instead. When you get 3 Subatomic Particles, make sure to buy the new quark upgrades when you can. If you get all of the rebuyables up to when they cost 6, you can either buy them again, or try to unlock Hexes. Either option might need a bit of grinding or pushing to get.
+First, buy one of the rebuyables, preferably Neutrons.
+Next, push your way back up, and then buy either a Proton, Electron or another Neutron.
+After that, keep buying more Neutrons, and when you can't, buy some Protons or Electrons instead.
+
+When you get 3 Subatomic Particles, make sure to buy the new quark upgrades when you can.
+If you get all of the rebuyables up to when they cost 6, you can either buy them again, or try to unlock Hexes.
+Either option might need a bit of grinding or pushing to get.
 
 ***
 
 ### HEXES
 
-In this part, what you need to do for the most part is just grind and push to unlock milestones and new upgrades. You should get at least 25 Hexes from resetting the first time to unlock the first two milestones. When you unlock the last Hex milestone, be sure to go purchase the new Core upgrades when you can. They shouldn't be that hard to get. After you get the Core Continuation upgrade and all of the new Core upgrades, you won't have to check Cores for a while. Then it's back to grinding.
+In this part, what you need to do for the most part is just grind and push to unlock milestones and new upgrades.
+You should get at least 25 Hexes from resetting the first time to unlock the first two milestones.
 
-> Also, once in a while you'll want to go back to Subatomic Particles to check if you can get some more of the rebuyables. Once you get get the Sub Core Particle Fusion upgrade, you should go and buy all of the new upgrades when you can.
+When you unlock the last Hex milestone, be sure to go purchase the new Core upgrades when you can.
+They shouldn't be that hard to get.
+After you get the Core Continuation upgrade and all of the new Core upgrades, you won't have to check Cores for a while.
+Then it's back to grinding.
 
-When you get 1e60 Hexes, either do a Demon Souls reset, or build up more to get the Hexed Subatomic Particle upgrade. If you pick the latter, be sure to make use of the upgrade and get more Subatomic Particles when you can. Then, you should try to unlock the highest milestone you can from the reset.
+> Also, once in a while you'll want to go back to Subatomic Particles to check if you can get some more of the rebuyables.
+> Once you get get the Sub Core Particle Fusion upgrade, you should go and buy all of the new upgrades when you can.
+
+When you get 1e60 Hexes, either do a Demon Souls reset, or build up more to get the Hexed Subatomic Particle upgrade.
+If you pick the latter, be sure to make use of the upgrade and get more Subatomic Particles while you still can.
+Then, you should try to unlock the highest Demon Souls milestone you can from the reset.
 
 ***
 
 ### DEMON SOULS
 
-For Demon Souls, always buy upgrades and Demonic Energy when you can. Gradually unlock more milestones, and keep more things when you reset. When you purchase Mad Hexes or Hex Mania, make sure to buy the newly unlocked upgrades when you have enough.
+For Demon Souls, always buy upgrades and Demonic Energy when you can.
+Gradually unlock more milestones, and keep more things when you reset.
+When you purchase Mad Hexes or Hex Mania, make sure to buy the newly unlocked upgrades when you have enough.
 
-> They might not seem worth it, but the upgrades are very good, because they increase the automated essence gain. This, in turn, boosts all of your production, on both branches of the tree.
+> They might not seem worth it, but the upgrades are very good, because they increase the automated essence gain.
+> This, in turn, boosts all of your production, on both branches of the tree.
 
-Then, you keep grinding until you can buy the Demonic Key and unlock the Demon Gateway. When you unlock Demon Gateway, you probably can complete the first challenge, Blazing Curse, in a reasonable amount of time. Or, first you can max out Demonic Energy, if you haven't already done so. After you complete the first challenge, try the next one. Exit it and buy more upgrades if you can't complete it within a reasonable time frame. For the third challenge, Reverse Polarity, you need to get the 1e14 demon soul milestone first. After that, use the effect from the third challenge to build up lots of Subatomic Particles to unlock Atoms.
+Then, keep grinding until you can buy the Demonic Key and unlock the Demon Gateway.
+When you unlock Demon Gateway, you probably can complete the first challenge, Blazing Curse, in a reasonable amount of time.
+Or you can first max out Demonic Energy, if you haven't already done so.
+
+After you complete the first challenge, try the next one.
+Exit it and buy more upgrades if you can't complete it within a reasonable time frame.
+For the third challenge, Reverse Polarity, you need to get the 1e14 demon soul milestone first.
+After that, use the effect from the third challenge to build up enough Subatomic Particles to unlock Atoms.
 
 ***
 
 ### ATOMS
 
-When you unlock Atoms, you will see two tabs. The second one is the most important. It contains the upgrade tree, which is essentially, a tree of upgrades. You will have to chose between different upgrades, and you should take into account what options that will give you for the next upgrade pick.
+When you unlock Atoms, you will see two tabs.
+The second one is the most important.
+It contains the Atomic Tree, which is essentially just a tree of upgrades.
+You will have to chose between different upgrades, and you should take into account what options that will give you for the next upgrade pick.
 
-> Generally, for speed, the upgrades that multiply Atom gain and Subatomic Particle gain are the best. Try to get an even distribution of both. Take into account the upgrade paths, and the higher costs on the further upgrades.
+> Generally, for speed, the upgrades that multiply Atom gain and Subatomic Particle gain are the best.
+> Try to get an even distribution of both.
+> Take into account the upgrade paths, and the higher costs on the further upgrades.
 
-Keep going until you get the 45 total Atoms milestone, and the you will unlock a new Demon Soul challenge. After that, attempt the challenge right after doing an Atom reset. DO NOT spend your atoms. The easiest way to beat the challenge is to just save some atoms, start the challenge, then buy the upgrade. After you complete it, grind more Demon Souls, Atom milestones, and Atom upgrades until you can unlock Prayers.
+Keep going until you get the 45 total Atoms milestone, and you will unlock a new Demon Soul challenge.
+After that, attempt the challenge right after doing an Atom reset.
+DO NOT spend your atoms.
+The easiest way to beat the challenge is to just save some atoms, start the challenge, then buy the upgrade.
+
+After you complete the challenge, grind more Demon Souls, Atom milestones, and Atom upgrades until you can unlock Prayers.
 
 ***
 
 ### PRAYERS
 
-On this layer, you just need to build up resources and get more prayers and prayer upgrades. Keep in mind that resetting a layer higher than it resets all prayer upgrades. (However, Hex and Subatomic Particle resets do not reset any prayer things besides prayer upgrades). Keep in mind that prayer resets also reset Divinity. Once you unlock Holiness, make sure to build it up (it resets if the resetting layer is higher than prayers) so you can buy Holy Channeling and Church Relics.
+In this layer, you just need to build up resources and get more Prayers and Prayer upgrades.
+Keep in mind that resetting a layer higher than it resets all Prayer upgrades.
+(However, Hex and Subatomic Particle resets do not reset any prayer things besides prayer upgrades.)
 
-> After that, your Prayer gain will be greatly boosted, so you can build up some more resources. Just keep buying more upgrades, occasionally grinding some Atoms and Demon Souls when you get stuck.
+Keep in mind that Prayer resets also reset Divinity.
+Once you unlock Holiness, make sure to build it up (it resets if the resetting layer is higher than Prayers) so you can buy Holy Channeling and Church Relics.
 
-When you unlock Hymns, it will be a bit confusing at first. Like Holiness, you get more by doing a prayer reset. However, the amount of Hymns you get is based on your Holiness. You need 250 Holiness for your first Hymn, 500 for your second, 750 for your third, etc. Once you buy all the prayer upgrades, keep building up more Prayers until you can unlock Sanctums.
+> After that, your Prayer gain will be greatly boosted, so you can build up more resources.
+> Just keep buying more upgrades, occasionally grinding some Atoms and Demon Souls when you get stuck.
+
+After you unlock Hymns, you can get Hymns on Prayer resets based on your Holiness.
+You need 250 Holiness for your first Hymn, 500 for your second, 750 for your third, etc.
+Once you buy all the prayer upgrades, keep building up more Prayers until you can unlock Sanctums.
 
 ***
 
 ### SANCTUMS
 
-This layer doesn't have much in itself. The screen is empty besides milestones. However, the first milestone unlocks a new mechanic for prayers: Research. The research will appear as a new column of upgrades to the right of the others. Read the requirements for unlocking them, and once you achieve them, it will unlock a new upgrade. These new upgrades are very useful, and will allow you to get many more Sanctums, especially the last one, Silver Sanctums.
+This layer doesn't have much in itself, right now there is only milestones.
+However, the first milestone unlocks a new mechanic for Prayers: Research.
 
-> Once you get 4 Sanctums, you unlock four more upgrades. If you can't reach the next one, reset for more Sanctums to unlock more automation milestones. The new last upgrade, Gold Sanctums, expands on Silver Sanctums and allows you to buy even more Sanctums.
+Research appears as a new column of Prayer upgrades to the right of the others.
+Read the research requirements, and once you achieve them, you can buy the research to unlock a new upgrade.
+These new upgrades are very useful, and will allow you to get many more Sanctums, especially the last one.
+
+> Once you get 4 Sanctums, you unlock four more upgrades.
+> If you can't reach the next one, reset for more Sanctums to unlock more automation milestones.
 
 Eventually, as more and more things are automated, you will reach 10 Sanctums, and you can unlock Relics.
 
@@ -82,31 +144,62 @@ Eventually, as more and more things are automated, you will reach 10 Sanctums, a
 
 ### RELICS
 
-Relics boost many aspects of the game, and you can improve upon that with an all-new feature: Activation. You will see a big box on your screen that says "Activate Relics", with a long description. What it does is activates one of your Relics to gain more buffs. However, to accomplish this, you need Light. Light is generated instead of points when you enter "Activate Relics". As you get closer to the goal of Light, "Activate Relics" will get brighter.
+Relics boost many aspects of the game, and you can improve upon that with an all-new feature: Activation.
+You will see a big box on your screen that says "Activate Relics", with a long description.
 
-> If you get stuck after you get the first Relic activated, then try generating more Light.
+What it does is activates one of your Relics to gain more buffs.
+However, to accomplish this, you need Light.
+Light is generated instead of points when you enter "Activate Relics".
+As you get closer to the goal of Light, "Activate Relics" will get brighter.
 
-After you get 19 Sanctums, you will unlock Devotion. These new rebuyables will give Devotion for each bought, which boosts Sanctum gain, allowing you to buy more relics. After you have gotten 2 Relics, go for the 22 Sanctums milestone. It will unlock a third Devotion rebuyable, further increasing Sanctum gain. After that, just keep going for more Relic activations and Sanctum milestones. Take note: if you get stuck after getting the milestone that keeps Sanctums on Atom resets, go get more Atoms to get unstuck. When you activate your 10th Relic, you will unlock Molecules. 
+> If you get stuck after you get the first Relic activated, try generating more Light, as activation effects are based on your Light.
+
+After you get 19 Sanctums, you will unlock Devotion.
+These new rebuyables will give Devotion for each purchase, which boosts Sanctum gain, allowing you to buy more Relics.
+After you get 2 Relics, go for the 22 Sanctums milestone.
+It will unlock a third Devotion rebuyable, further increasing Sanctum gain.
+
+After that, just keep going for more Relic activations and Sanctum milestones.
+If you get stuck after getting the milestone that keeps Sanctums on Atom resets, go get more Atoms to get unstuck.
+When you activate your 10th Relic, you will unlock Molecules. 
 
 ***
 
 ### MOLECULES
 
-Molecules is fairly simple compared to the chaos of previous layers. Just build up your atoms, and reset for Molecules when the gain starts slowing down. Aim for more Molecule milestones, as they unlock more automation and let you keep more things on Molecule resets. As for Molecule upgrades (they can be found under Constructor), they are always worth it because all Molecule things are based off of best or total Molecules.
+Molecules is fairly simple compared to the chaos of Relics.
+Just build up your Atoms, and reset for Molecules when the gain starts slowing down.
 
-> When you get the first upgrade that costs atoms, your atom gain will rise dramatically, and you will be able to get a lot more Molecules on each Molecule reset.
+Aim for more Molecule milestones, as they unlock more automation and let you keep more things on Molecule resets.
+As for Molecule upgrades (they can be found under the Constructor tab), they are always worth it because all Molecule things are based off of best or total Molecules.
 
-As you progress, your total Unique Molecules (the number of Molecule upgrades you have) will start boosting things, and some upgrades will give you extra Unique Molecules. Don't forget to check Relics once in a while to see if you can get or activate another Relic. If you think it's getting a bit slow, go for the challenge achievements (the right-most column). You can get some more now that you have unlocked a row 5 layer. Then, once you get your 15th relic, you will unlock Good Influence.
+> When you get the first upgrade that costs Atoms, your atom gain will rise dramatically, and you will be able to get a lot more Molecules on each Molecule reset.
+
+As you progress, your total Unique Molecules (the number of Molecule upgrades you have) will start boosting things, and some upgrades will give you extra Unique Molecules.
+Don't forget to check Relics once in a while to see if you can get or activate another Relic.
+
+If you think it's getting a bit slow, go for the challenge achievements (the right-most column of achievements).
+You can get some more now that you have unlocked a row 5 layer. Then, once you get your 15th Relic, you will unlock Good Influence.
 
 ***
 
 ### GOOD INFLUENCE
 
-Good Influence is also simpler than a lot of other layers, but now you have to mange your Relics, Light, Molecules and Good Influence. The complexity is starting to ramp up again. In this layer, you have to do more resets, and accumulate lots of Devotion to gain more Relics and Good Influence. Always buy the Good Influence rebuyables when you can afford one, because not only does the Good Influence effect not go down, it allows you to increase it further because Good Influence is a static resource.
+Good Influence is also simpler than a lot of other layers, but now you have to mange your Relics, Light, Molecules and Good Influence.
+In this layer, you have to do more resets, and accumulate lots of Devotion to gain more Relics and Good Influence.
 
-> Don't forget to go back and get some more Molecules every once in a while. Additionally, at 21 Good Influence you unlock 3 new Molecule upgrades.
+Always buy the Good Influence rebuyables when you can afford one, because not only does the Good Influence effect not go down, it allows you to increase it further (as Good Influence is a static resource and the effect is based on total).
 
-Make sure to get the first Molecule milestone which gives passive Molecule gain. Don't worry about the second one yet. Now that Molecules are automated, jest keep getting more Good Influence milestones and relics, letting you get more Good Influence and faster. Once the Good Influence effect reaches 1e2500, it will softcap dramatically, and eventually you won't be able to get any more Good Influence rebuyables. Make sure you have gotten the third relic upgrade, then push for more Light if you still can. Soon enough, you will have enough demon souls to unlock Evil Influence.
+> Don't forget to go back and get some more Molecules every once in a while.
+> Additionally, at 21 Good Influence you unlock 3 new Molecule upgrades.
+
+Make sure to get the first Molecule milestone which gives passive Molecule gain.
+Don't worry about the second one yet.
+Now that Molecules are automated, jest keep getting more Good Influence milestones and relics, letting you get more Good Influence and faster.
+
+Once the Good Influence effect reaches 1e2500, it will softcap dramatically, and eventually you won't be able to get any more Good Influence rebuyables.
+Make sure you have gotten the third Relic upgrade, then push for more Light if you still can.
+Soon enough, you will have enough Demon Souls to unlock Evil Influence.
 
 ***
 
