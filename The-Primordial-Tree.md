@@ -205,103 +205,223 @@ Soon enough, you will have enough Demon Souls to unlock Evil Influence.
 
 ### EVIL INFLUENCE
 
-Unlike what you would assume, Evil Influence is not at all like Good Influence. Its mechanics will remind you of hexes and prayers, with how the upgrades and resource generation works. All you need to do is keep buying more upgrades, and getting more Relics and Good Influence when you can. Make sure to enter relic activation after getting more Good Influence, because Light gain is now based off of your Good Influence (from the third relic upgrade.) Keep accumulating Evil Power to get the milestones and more Evil Influence.
+Although their names are similar, Evil Influence is not at all like Good Influence.
+Its mechanics will likely remind you of Hexes and Prayers, with how the upgrades and resource generation works.
+All you need to do is keep buying more upgrades, and getting more Relics and Good Influence when you can.
+
+Make sure to enter relic activation after getting more Good Influence, because Light gain is now based off of your Good Influence (from the third relic upgrade.)
+Keep accumulating Evil Power to get the milestones and more Evil Influence.
 
 > If you are stuck, make sure you aren't missing anything (e.g. can get another upgrade or Relic) and if that's not it, just come back a bit later, and your Evil Power will have accumulated offline, and you should be able to get further.
 
-When you get the last milestone, you will unlock the Gate of Evil, which provides more challenges to complete. Some of these challenges require some thinking, but they shouldn't be overly hard. Once you complete the third one, you will unlock Wars.
+When you get the last milestone, you will unlock the Gate of Evil, which provides more challenges to complete.
+Some of these challenges require some thinking, but they shouldn't be overly hard.
+Once you complete the third one, you will unlock Wars.
 
 ***
 
 ### WARS
 
-Wars conjoins the good and evil branches of the tree, requiring both Good Influence and Evil Influence to reset. Once you have enough, immediately reset for a War. There is no point in delaying. Doing a War reset will reset almost everything, but give boosts to every aspect of the game. There are also milestones which automate tons of different things. Once you reach the end of Evil Influence again, push for the Good Influence and Evil Influence required, and you should be able to reset for your second War.
+Wars combines the good and evil branches of the tree, requiring both Good Influence and Evil Influence to reset.
+Once you have enough, immediately reset for a War; there is no point in delaying.
 
-> If you find yourself getting stuck in a part, refer to that respective section on this page. Making sure you enabled any new autobuyers from War milestones also could help. Make sure you didn't miss anything.
+Doing a War reset will reset almost everything, but give boosts to every aspect of the game.
+There are also milestones which automate tons of different things.
+Once you reach the end of Evil Influence again, push for the Good Influence and Evil Influence required, and you should be able to reset for your second War.
 
-When you reset for a second War, you will unlock a new Gate of Evil challenge. This is important, because your Evil Influence gain starts falling behind, and the reward for this new challenge is a multiplier to your Evil Influence gain. One thing to note is that this new challenge is very hard and requires some strategy.
+> If you find yourself getting stuck in a part, refer to that respective section on this page.
+> Making sure you enabled any new autobuyers from War milestones could also help.
+> Make sure you didn't miss anything.
+
+When you reset for a second War, you will unlock a new Gate of Evil challenge.
+This is important, because your Evil Influence gain starts falling behind, and the reward for this new challenge is a multiplier to your Evil Influence gain.
+One thing to note is that this new challenge is very hard and requires some strategy.
 
 > In the new Gate of Evil challenge, try to maximize your Evil Power in every possible way, including, but not limited to:
 >
-> - not doing any manual resets to keep your currencies
+> - Not doing any manual resets to keep your currencies
 >
-> - only picking upgrades that boost your Evil Power when possible
+> - Only picking upgrades that boost your Evil Power when possible
 >
-> When it seems that you can't get your Evil Power any higher, forgo Evil Power generation and try to maximize your Evil Influence and Relics to push for the rest of the Evil Influence upgrades. Once you get most of them, your Evil Power generation will shoot up again, allowing you to complete the challenge once you get all the upgrades.
-> 
+> When it seems that you can't get your Evil Power any higher, forgo Evil Power generation and try to maximize your Evil Influence and Relics to push for the rest of the Evil Influence upgrades.
+> Once you get most of them, your Evil Power generation will shoot up again, allowing you to complete the challenge once you get all the upgrades.
 
-In the third War, you will start having to go to the Influences tab in War. This tab has rebuyables which boost your Good Influence and Evil Influence gain. In the fourth and fifth Wars, you will unlock another rebuyable each. If you get stuck, generate some more Light, and make sure you didn't miss anything (e.g. never re-got the demon soul challenges.) After the fifth War, until the ninth War, there isn't really anything new, just keep getting more War rebuyables, generating more Light etc.
+In the third War, you will start having to go to the Influences tab in the War layer.
+This tab has rebuyables which boost your Good Influence and Evil Influence gain.
 
-> When you get your ninth War, you will unlock another rebuyable, which boosts molecule gain. This won't seem very important yet, but it will soon.
+In the fourth and fifth Wars, you will unlock another rebuyable each.
+If you get stuck, generate some more Light, and make sure you didn't miss anything (e.g. never re-got the Demon Soul challenges.)
+After the fifth War, until the ninth War, there isn't really anything new, just keep getting more War rebuyables, generating more Light, etc.
 
-At your tenth war, you will unlock Cellular Life, which needs 1e25 molecules to unlock. Just keep going until you have enough. You won't be able to get your eleventh War yet, so focus on unlocking Cellular Life.
+> When you get your ninth War, you will unlock another rebuyable, which boosts Molecule gain.
+> This won't seem very important yet, but it will soon.
+
+At your tenth war, you will unlock Cellular Life, which needs 1e25 molecules to unlock.
+Just keep going until you have enough.
+You won't be able to get your eleventh War yet, so focus on unlocking Cellular Life.
 
 ***
 
 ### CELLULAR LIFE
 
-Cellular Life consists of milestones, and rebuyables called Tissues. The later Tissues are always better than the previous ones, so make sure to buy them in that order. As you get more milestones, you will keep more things on reset, and unlock more Tissues. Once you unlock the last Tissue - Connective Tissue - and buy one, you should be able to get your eleventh War. Keep building up more Molecules, getting more Cellular Life and Connective Tissues, and get more Wars.
+Cellular Life consists of milestones, and rebuyables called Tissues.
+The later Tissues are always better than the previous ones, so make sure to buy them in that order.
 
-> Make sure to check Wars once in a while even if you can't get another to get more Influences, because these are vital.
+As you get more milestones, you will keep more things on reset, and unlock more Tissues.
+Once you unlock Connective Tissue and buy one, you should be able to get your eleventh War.
+Keep building up more Molecules, getting more Cellular Life, Connective Tissues, and Wars.
 
-The milestone for the eleventh War decreases the scaling of Relic Hoarding, which allows you to get more of them, and get closer to your twelfth War. The War milestones after that increase the cap on Power of Good, so make sure to buy that up to max again. At this point you should have the last Cellular Life milestone. If you don't, go get it right away. It automates Cellular Life gain, which is vital for what lies ahead. Once you get that milestone, spam Tissues and get more Wars. Once you get your eighteenth War, you can automate your Tissues, so you can finally relax.
+> Make sure to check Wars once in a while even if you can't get another War to buy more Influences, because these are vital.
 
-> Keep pushing until you get twenty-two Wars, because that milestone increases the max Power of Good by a lot. Once you achieve max of Power of Good again - if you get stuck - grind some more Light.
+The milestone for the eleventh War decreases the scaling of Relic Hoarding, which allows you to get more of them, and get closer to your twelfth War.
+The War milestones after that increase the cap on Power of Good, so make sure to max it again.
 
-Once you get your twenty-fourth War, you will unlock Protein, which is a new tab in Cellular Life. Protein is basically a mini-reset which converts your Cellular Life to Protein, which you can spend on some rebuyables. Keep getting more Protein, and make sure to check back at Wars once in a while. If you are unsure what rebuyables to buy, you can always use nerd mode to see the formulas. Eventually, you will reach thirty-six wars, and you will auto get Wars from then on from the milestone.
+At this point, you should have the last Cellular Life milestone.
+If you don't, go get it right away.
+It automates Cellular Life gain, which is vital for what lies ahead.
 
-> Your Protein scaling will start to get slower when you near sixty Wars, but when you reach it, you will unlock three more Protein rebuyables and unlock an autobuyer for Influences. At this point, you can focus solely on Protein (with occasionally grinding some more Light.)
+Once you get that milestone, buy lots of Tissues and get more Wars.
+Once you get your eighteenth War, you can automate your Tissues, so you can finally relax.
 
-As you buy enough of the rebuyable "Passive Discovery" you will notice that it is less efficient to use the Protein mini-reset button than to just wait. From there on, the game becomes less active again. Just keep getting more protein rebuyables until you achieve the sixty-four Wars milestone, which will further boost your passive Protein gain (and disable the Protein mini-reset button because it's now useless.) Lastly, the sixty-seven Wars milestone will improve some effect formulas, allowing you to get through that last push to seventy Wars, allowing you to do a Chaos reset.
+> Keep pushing until you get 22 Wars, because that milestone increases the max Power of Good by a lot.
+> Once you achieve max of Power of Good again - if you get stuck - grind some more Light.
+
+Once you get your twenty-fourth War, you will unlock Protein, which is a new tab in Cellular Life.
+Protein is basically a mini-reset which converts your Cellular Life to Protein, which you can spend on some rebuyables.
+
+Keep getting more Protein, and make sure to check on Wars once in a while.
+If you are unsure what rebuyables to buy, you can always use nerd mode to see the formulas.
+Eventually, you will reach 36 wars, and you will auto get Wars from then on from the milestone.
+
+> Your Protein scaling will start to get slower when you near 60 Wars, but when you reach it, you will unlock three more Protein rebuyables and an autobuyer for Influences.
+> At this point, you can focus solely on Protein (with occasionally grinding some more Light.)
+
+As you buy enough of the rebuyable "Passive Discovery" you will notice that it is less efficient to use the Protein mini-reset button than to just wait.
+From there on, the game becomes less active again.
+Just keep getting more protein rebuyables until you achieve the 64 Wars milestone, which will further boost your passive Protein gain (and disable the Protein mini-reset button because it's now useless.)
+
+Lastly, the 67 Wars milestone will improve some effect formulas, allowing you to get through that last push to 70 Wars, allowing you to do a Chaos reset.
 
 ***
 
 ### CHAOS
 
-Chaos resets a lot of things. Overall, Chaos will probably remind you of Wars. From the first Chaos milestone, you will keep Wars equal to your Chaos, which is incredibly useful. Just grind your way back up to where you were before, like you did with Wars. The cost reduction on Innate Evil from the first Chaos milestone, combined with Chaos' effects, will allow you to barely reach the seventy-five Wars you need to do your next Chaos reset. After that, it gets a bit more exiting.
+Chaos resets a lot of things.
+Overall, Chaos will probably remind you of Wars.
+From the first Chaos milestone, you will keep Wars equal to your Chaos, which is incredibly useful.
 
-> Remember to check for anything you missed if your progression gets suspiciously slow. One common thing to miss is challenges, so make sure to check the Demon Soul and Evil Influence challenges.
+Just grind your way back up to where you were before, like you did with Wars.
+The cost reduction on Innate Evil from the first Chaos milestone, combined with Chaos' effects, will allow you to barely reach the 75 Wars you need to do your next Chaos reset.
+After that, it gets a bit more exiting.
 
-The second Chaos milestone will let you keep your War milestones on reset, and also unlock more automation, which speeds up progression by a lot. It also unlocks The Tides, which are challenges. Enter the first one, Tide of Evil, as soon as you unlock it, because you need the completion award to get your third Chaos. In the challenge, you will not be able to access Good Influence in any way, however, your Demon Soul and Evil Influence gain are boosted. It isn't too complicated, and you should be able to finish it without too much trouble.
+> Remember to check for anything you missed if your progression gets suspiciously slow.
+> One common thing to miss is challenges, so make sure to check the Demon Soul and Evil Influence challenges.
 
-> The Tides are repeatable challenges, but you cannot complete any a second time yet. The explanation about the completion limits is in The Tides tab.
+The second Chaos milestone will let you keep your War milestones on reset, and also unlock more automation, which speeds up progression by a lot.
+It also unlocks The Tides, which are Chaos challenges.
+You should enter the first one, Tide of Evil, as soon as you unlock it, because you need the completion reward to get your third Chaos.
 
-Once you get your third Chaos, you are finally free of having to wait for the Good Influence rebuyables to be autobought, from the effect of the third Chaos milestone. That milestone also unlocks another Tide, Tide of Good. Tide of Good isn't that hard, just make sure that you don't miss anything, like normal. You will most likely get stuck near the end, but you get get that last bit more by grinding more Light and Protein. The fourth Chaos milestone lets you keep molecule milestones on reset, which will greatly speed up your runs.
+In the challenge, you will not be able to access Good Influence in any way, however, your Demon Soul and Evil Influence gain are boosted.
+It isn't too complicated, and you should be able to finish it without too much trouble.
 
-> The fourth Chaos allows you to complete Tides an additional time, so go and complete Tide of Evil again. With that, you can get your fifth Chaos. The fifth Chaos milestone lets you keep evil influence challenge completions.
+> The Tides are repeatable challenges, but you cannot complete any a second time yet.
+> The explanation about the completion limits is in The Tides tab.
 
-You can complete Tide of Good a second time at four or five Chaos, but you will need it to get your sixth Chaos. You should be starting to get the hang of it by now. Go and complete both of The Tides a third time, and build up to your eighth Chaos. Then, go complete both of The Tides a fourth time. The requirement to finish Tide of Good will seem absurd, but you keep enough Wars on Chaos resets now to start getting Cellular Life and Protein in Tide of Good, which allows you to get much further.
+Once you get your third Chaos, you are finally free of having to wait for the Good Influence rebuyables to be autobought, from the effect of the third Chaos milestone.
+That milestone also unlocks another Tide, Tide of Good.
+
+Tide of Good isn't that hard, just make sure that you don't miss anything, like normal.
+You will most likely get stuck near the end, but you get that last bit more by grinding more Light and Protein.
+The fourth Chaos milestone lets you keep molecule milestones on reset, which will greatly speed up your runs.
+
+> The fourth Chaos allows you to complete Tides an additional time, so go and complete Tide of Evil again.
+> With that, you can get your fifth Chaos.
+> The fifth Chaos milestone lets you keep evil influence challenge completions.
+
+You can complete Tide of Good a second time at four or five Chaos, but you will need it to get your sixth Chaos.
+You should be starting to get the hang of it by now.
+
+Go and complete both of The Tides a third time, and build up to your eighth Chaos.
+Then, go complete both of The Tides a fourth time.
+The requirement to finish Tide of Good will seem absurd, but you keep enough Wars on Chaos resets now to start getting Cellular Life and Protein in Tide of Good, which allows you to get much further.
 
 > After you get your ninth Chaos, the amount of Wars you need for the next Chaos will start scaling twice as fast.
 
-Once you reach ten Chaos, you should push for more Cellular Life, because once you get ten thousand, you can unlock Multicellular Organisms. (Phew, that name is a mouthful.)
+Once you reach ten Chaos, you should push for more Cellular Life, because once you get ten thousand, you can unlock Multicellular Organisms.
 
 ***
 
 ### MULTICELLULAR ORGANISMS
 
-Resetting for Multicellular Organisms actually... doesn't reset anything. (The name is long, so let's just call it Organisms from now on.) Once you get your first Organism, you will notice something odd. There's not much of anything in either of the tabs. That is because the main feature of the Organisms layer is Assimilation. If you have played TPT, you will notice that it resembles Mastery. However, don't worry, it's (hopefully) not as grind-y and annoying. You should immediately start your first Assimilation search, and start Assimilating Essence.
+Resetting for Multicellular Organisms actually... doesn't reset anything.
+(The name is long, so let's just call it Organisms from now on.)
 
-> Assimilating Essence isn't all that hard, just keep buying more rebuyables and upgrades, and resetting for more Essence. After you max everything, you are only a short push away from completing the Assimilation. The rewards from Assimilations can be seen in the Rewards subtab.
+Once you get your first Organism, you will notice something odd.
+There's not much of anything in either of the tabs.
+That is because the main feature of the Organisms layer is Assimilation.
 
-Keep completing Tide of Good more times, and build up to seventeen Chaos. Then, push for more Cellular Life (you should be able to get another Organism by doing that) and start Assimilating Cores. Assimilating Cores won't be too difficult; if you get stuck you should push for more Essence. That usually helps more than grinding Core resets. If you get stuck after the passive core generation, double-check that you got all the upgrades and rebuyables you could.
+If you have played The Prestige Tree, you will notice that Assimilation resembles Mastery.
+However, don't worry, it's (hopefully) not as grind-y and annoying.
+You should immediately start your first Assimilation search, and start Assimilating Essence.
 
-> By the way, if you didn't already know, you can press and hold a rebuyable to buy it repeatedly. A lot more efficient than just clicking, especially for large amounts of rebuyables.
+> Assimilating Essence isn't all that hard, just keep buying more rebuyables and upgrades, and resetting for more Essence.
+> After you max everything, you are only a short push away from completing the Assimilation.
+> Once you complete it, you can see what you get in the Rewards tab.
 
-After Assimilating Cores, go get the nineteen Chaos milestone, which will drastically speed up your runs. At this point you can get the sixth Tide of Evil completion, though getting a couple more Chaos will make it faster. The Chaos runs may seem to take a while, but it's not as long as it seems. At this point they will only take a couple minutes each. Additionally, when you hit the twenty-four Chaos milestone, those runs will get even faster.
+Keep completing Tide of Good more times, and build up to seventeen Chaos.
+Then, push for more Cellular Life (you should be able to get another Organism by doing that) and start Assimilating Cores.
 
-> Once you have the twenty-four Chaos milestone, you can complete Tide of Evil again. At this point, the Tide of Good reward starts barely increasing upon more completions, however, you should still complete it more because its effect is exponentiation.
+Assimilating Cores won't be too difficult; if you get stuck you should push for more Essence.
+That usually helps more than grinding Core resets.
+If you get stuck after the passive core generation, double-check that you got all the upgrades and rebuyables you could.
 
-Keep pushing until you get your twenty-fifth Chaos. After pushing a bit more, you will be able to get your third Organism. If you get stuck and are sure you didn't miss anything, just go offline for a bit and you should be able to start Assimilating Quarks. If you get stuck in the Assimilation, make sure you have bought as many Empowered Cores as possible. Upon finishing the Assimilation, you will be able to unlock a new tab, called The Decipherer. Basically all you need to do is buy as many rebuyables as you can.
+> By the way, if you didn't already know, you can press and hold a rebuyable to buy it repeatedly.
+> A lot more efficient than just clicking, especially for large amounts of rebuyables.
 
-> Getting another Chaos at this point will unlock even more Quark upgrades and another Quark rebuyable. Keep resetting for more Chaos, and make sure you have all the Tide of Good completions. At twenty-eight Chaos, you will get another milestone, further speeding up your runs.
+After Assimilating Cores, go get the 19 Chaos milestone, which will drastically speed up your runs.
+At this point you can get the sixth Tide of Evil completion, though getting a couple more Chaos will make it faster.
 
-At twenty-nine Chaos, you should be able to push for enough Cellular Life to get another Organism. Then you can begin Assimilating Subatomic Particles. This Assimilation is not that much different from the previous ones. Just make sure you don't keep doing many small Subatomic Particle resets, because that is very inefficient. Since you can bulk Subatomic Particles, you should try to get as many per reset as possible, even if it makes each run take a bit longer. If you get stuck on the last few upgrades, just make sure you have everything possible and wait a little bit.
+The Chaos runs may still feel long, but it's not as long as it seems.
+At this point they will only take a couple minutes each.
+Additionally, when you hit the 24 Chaos milestone, those runs will get even faster.
 
-> The last new upgrade from Assimilating Subatomic Particles, Particle of the Flow, is very strong and should allow you to get many more Chaos. Keep getting more Tide of Good completions, which do much more after you get the thirty Chaos milestone.
+> Once you have the 24 Chaos milestone, you can complete Tide of Evil again.
+> At this point, the Tide of Good reward starts barely increasing upon more completions, however, you should still complete it more because its effect is exponentiation.
 
-Keep going until you get the thirty-three Chaos milestone, which allows for many more Multicellular Organisms. Once you get seven Organisms, you can start Assimilating Hexes. The same drill as Assimilating Subatomic Particles, except you should aim for the Hex milestones as early as you can because those will drastically speed up your resets. Once you finish Assimilating Hexes, you should aim to purchase the new last Hex upgrade, True Hexes. This unlocks a new tab called The Breaker. On this tab, you can break limits of things at the price of your Evil Influence gain. It is always worth it unless you need a lot of Evil Influence or Evil Power for something specific.
+Keep pushing until you get your twenty-fifth Chaos.
+After pushing a bit more, you will be able to get your third Organism.
+If you get stuck and are sure you didn't miss anything, just go offline for a bit and you should be able to start Assimilating Quarks.
 
-> If you get stuck on the Tide of Good challenges, you should be able to get another Chaos. Once you get to thirty-eight Chaos, runs become slightly faster still and once you get all the Tide of Good completions you can, you should be able to get twelve Organisms.
+If you get stuck in the Assimilation, make sure you have bought as many Empowered Cores as possible.
+Upon finishing the Assimilation, you will be able to unlock a new tab, called The Decipherer.
+Basically all you need to do is buy as many rebuyables as you can.
 
-Once you get twelve Organisms, you can start the next Assimilation.
+> Getting another Chaos at this point will unlock even more Quark upgrades and another Quark rebuyable.
+> Keep resetting for more Chaos, and make sure you have all the Tide of Good completions.
+> At 28 Chaos, you will get another milestone, further speeding up your runs.
+
+At 29 Chaos, you should be able to push for enough Cellular Life to get another Organism.
+Then you can begin Assimilating Subatomic Particles.
+
+This Assimilation is not that much different from the previous ones.
+Just make sure you don't keep doing many small Subatomic Particle resets, because that is very inefficient.
+Since you can bulk Subatomic Particles, you should try to get as many per reset as possible, even if it makes each run take a bit longer.
+If you get stuck on the last few upgrades, just make sure you have everything possible and wait a little bit.
+
+> The last new upgrade from Assimilating Subatomic Particles, Particle of the Flow, is very strong and should allow you to get many more Chaos.
+> Keep getting more Tide of Good completions, which do much more after you get the 30 Chaos milestone.
+
+Keep going until you get the 33 Chaos milestone, which allows for many more Multicellular Organisms.
+Once you get seven Organisms, you can start Assimilating Hexes.
+
+This Assimilation is similar to the Subatomic Particles one, except you should aim for the Hex milestones as early as you can because those will drastically speed up your resets.
+Once you finish Assimilating Hexes, you should aim to purchase the new last Hex upgrade, True Hexes.
+This unlocks a new tab called The Breaker.
+
+In the Breaker, you can break the limits of things at the price of your Evil Influence gain.
+It is always worth it unless you need a lot of Evil Influence or Evil Power for something specific.
+
+> If you get stuck on the Tide of Good challenges, you should be able to get another Chaos.
+> Once you get to 38 Chaos, runs become faster still and once you get all the Tide of Good completions you can, you should be able to get 12 Organisms.
+
+Once you get 12 Organisms, you can start the next Assimilation.
